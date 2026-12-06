@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-12-06T13:01:19.652232+00:00",
+  "stage": "C",
+  "status": "COMPLETED_STOPPED_FOR_REPORT_REVIEW",
+  "numerical_producers": [
+    "src/workflow/14_roles_sensitivities.py",
+    "src/workflow/15_verify_C_from_source.py"
+  ],
+  "file_sha256": {
+    "results/workflow/C/missing_AIAcc_group_bounds.csv": "0f8343303d910bdcb2136defecdb12b07bf3b5658ac18db5c25bce1f29281439",
+    "results/workflow/C/row_flow.csv": "adf5b4cfbbd93f0187c9940f22998a78048ee3d49c24b03e57591ef915d4a114",
+    "results/workflow/C/missing_AIAcc_contrast_bounds.json": "59c3550ee04ef985ac71841e3f83f8bb16183025e35e2c014f838420807f40ca",
+    "results/workflow/C/sensitivity_contrasts.csv": "77c93c9f9ba61bb4b0a58284df3b7676738d5dfc19b3c0656efd09d8e8e3db1b",
+    "results/workflow/C/integrity_checks.json": "1022a68fc94d17d54bfa806fb45be52a0ddaef21d96b2e5d9af478a182b5f6b2",
+    "results/workflow/C/role_descriptions.csv": "c89583d594db3c1a31388face3bc91188047d5c8cd488e59edfb47ece7d251cd",
+    "results/workflow/C/role_constituent_counts.csv": "89f1021f989568b5dc8bde8a753f5af4d1644924319a9d2b026477d887b16366",
+    "results/workflow/C/sensitivity_estimates.csv": "47be448b9bf7053128c1d6824f652ff073e1ebbc1efbc45bf2f3f3637717ee40",
+    "results/workflow/C/source_reconstruction_checks.json": "83fc56eb322184089fdc5d40b059335b95efca3dcce04f0251e96a11e2a4ccb0",
+    "src/workflow/14_roles_sensitivities.py": "33bdb3472c110ebcd3bd085eafb6140d0d03e2f932c8495fa38fa38720199efd",
+    "src/workflow/15_verify_C_from_source.py": "22e94fa84225508bc96cb47a051aaea4077401b358aaf1b97ce9827f6a4a5097",
+    "notes/workflow/C_approval.json": "7a921b295d3fefdb07d064a26350b463c750249162415044221766f226984c51",
+    "notes/workflow/C_execution.json": "94d3b44b2d520446e69b2b5eefc1e7640050ec950e932d0c5c2207e77c014ba7",
+    "notes/workflow/C_events.jsonl": "c3f4e8aaafd0abe68f0a321262d724fa8ad1f9bb677d2d42de9749ef234cb177",
+    "reports/workflow_C.md": "5651e70d65d243f3e0d4ef8efd0a88b5f50a44083f34b17efffbee461f7ed140",
+    "notes/autonomous_preparation/task_template.md": "315da34fc0a0e0ad5505c46cf1b86e23f481089927b1a01504021f788efceec6",
+    "notes/autonomous_preparation/new_chat_start_instructions.md": "a7ae67f0308598c376e28ccadc3083267973cc1fc56e9b616e6914db4506db20",
+    "notes/autonomous_preparation/input_package_checklist.md": "c7851ac731bb9b8da9dad7669037a2f6828bab02e4d5550ccca41a57203299c5"
+  },
+  "same_context_source_reconstruction": "PASSED; not human/Autonomous verification",
+  "human_verification": "PENDING",
+  "Autonomous_package_assembled": false,
+  "Autonomous_launched": false,
+  "external_upload_or_submission": false
+}

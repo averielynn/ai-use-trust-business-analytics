@@ -1,0 +1,74 @@
+{
+  "producer": "src/workflow/10_prepare_sample.py",
+  "scope": "sample and coding integrity only; no outcome summaries",
+  "sample_counts": {
+    "source": 49191,
+    "professional": 37467,
+    "current_professional": 21034,
+    "valid_accuracy": 20775,
+    "missingness_base": 20512,
+    "primary": 20285
+  },
+  "missingness": {
+    "AIAcc_missing_current_professionals": 259,
+    "WorkExp_missing_current_professionals": 522,
+    "WorkExp_unavailable_after_valid_accuracy": 490
+  },
+  "integrity_counts": {
+    "source_missing_id": 0,
+    "source_duplicate_id": 0,
+    "source_csv_shape_errors": 0,
+    "unexpected_AISelect": 0,
+    "unexpected_AIAcc": 0,
+    "invalid_nonmissing_WorkExp_current_professionals": 0,
+    "role_missing_base": 0,
+    "role_missing_primary": 0,
+    "role_unknown_base": 0,
+    "role_multiselect_base": 0,
+    "task_unknown_token_rows_base": 0,
+    "task_duplicate_same_status_rows_base": 0,
+    "task_status_conflict_rows_base": 0,
+    "writing_code_conflict_rows_base": 0,
+    "task_status_answers_missing_base": 1438,
+    "row_outcome_coding_errors": 0,
+    "WorkExp_gt_60_primary": 4
+  },
+  "band_denominators": [
+    {
+      "Professional work experience (years)": "<5 (recorded 1-4)",
+      "missingness_base_n": 4230,
+      "primary_n": 4146,
+      "AIAcc_missing_n": 84
+    },
+    {
+      "Professional work experience (years)": "5 to <10",
+      "missingness_base_n": 4749,
+      "primary_n": 4688,
+      "AIAcc_missing_n": 61
+    },
+    {
+      "Professional work experience (years)": "10+",
+      "missingness_base_n": 11533,
+      "primary_n": 11451,
+      "AIAcc_missing_n": 82
+    }
+  ],
+  "warnings": [],
+  "writing_code_sensitivity_needs_review_before_use": false,
+  "coding_checks": {
+    "synthetic_boundary_and_missingness_cases": true,
+    "five_level_scale_preserved_rowwise": true,
+    "neutral_not_distrust": true,
+    "missing_outcome_not_zero": true,
+    "source_and_frozen_hashes_unchanged": true,
+    "no_merge_or_deduplication": true,
+    "local_data_ignored": true,
+    "sample_denominators_match_prior_intake": true
+  },
+  "explicit_distrust_aggregated": false,
+  "trust_level_frequencies_computed": false,
+  "outcome_rates_or_group_differences_computed": false,
+  "intervals_tests_or_models_computed": false,
+  "human_verification": "PENDING",
+  "Workflow_B": "AWAITING USER APPROVAL"
+}

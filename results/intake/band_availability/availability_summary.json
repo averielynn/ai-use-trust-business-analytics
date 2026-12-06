@@ -1,0 +1,53 @@
+{
+  "producer": "src/06_check_band_availability.py",
+  "recorded_utc": "2026-12-04T21:29:05.096501+00:00",
+  "source_sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+  "authorization": "User authorized only candidate band size/availability and plan/Workflow preparation",
+  "candidate_bands_approved": false,
+  "source_n": 49191,
+  "professional_current_ai_n": 21034,
+  "WorkExp_missing_in_current_professionals": 522,
+  "WorkExp_invalid_nonmissing_in_current_professionals": 0,
+  "valid_WorkExp_n": 20512,
+  "provisional_primary_n": 20285,
+  "AIAcc_unavailable_with_valid_WorkExp_n": 227,
+  "primary_eligibility_n_excluded_if_WorkExp_gt_60": 4,
+  "minimum_candidate_primary_band_n": 4146,
+  "checks": {
+    "all_original_hashes_match": true,
+    "bands_nonoverlapping_cover_valid_range": true,
+    "counts_reconcile": true,
+    "joint_eligibility_matches_prior_intake": true
+  },
+  "outcomes_computed": false,
+  "trust_level_frequencies_computed": false,
+  "distrust_indicator_computed": false,
+  "statistical_tests_run": false,
+  "filter_order_note": "This diagnostic applies WorkExp before AIAcc; final joint eligible count matches prior intake's opposite order.",
+  "records": [
+    {
+      "Professional work experience (years)": "<5 (recorded 1-4)",
+      "integer_min": 1,
+      "integer_max": 4,
+      "current_professionals_valid_WorkExp": 4230,
+      "also_valid_AIAcc_provisional_primary_n": 4146,
+      "AIAcc_unavailable_after_valid_WorkExp": 84
+    },
+    {
+      "Professional work experience (years)": "5 to <10",
+      "integer_min": 5,
+      "integer_max": 9,
+      "current_professionals_valid_WorkExp": 4749,
+      "also_valid_AIAcc_provisional_primary_n": 4688,
+      "AIAcc_unavailable_after_valid_WorkExp": 61
+    },
+    {
+      "Professional work experience (years)": "10+",
+      "integer_min": 10,
+      "integer_max": 100,
+      "current_professionals_valid_WorkExp": 11533,
+      "also_valid_AIAcc_provisional_primary_n": 11451,
+      "AIAcc_unavailable_after_valid_WorkExp": 82
+    }
+  ]
+}

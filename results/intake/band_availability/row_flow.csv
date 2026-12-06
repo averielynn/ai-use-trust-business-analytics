@@ -1,0 +1,6 @@
+step,before,after,excluded,reason,status
+Source rows,49191,49191,0,Read original pinned public file,unapproved candidate availability diagnostic
+Professional identity,49191,37467,11724,MainBranch exactly matches professional developer identity,unapproved candidate availability diagnostic
+Current development-AI use,37467,21034,16433,"AISelect daily, weekly, or monthly/infrequently; exclude plan-only use",unapproved candidate availability diagnostic
+Valid recorded professional work experience,21034,20512,522,WorkExp integer 1-100; keep missing/invalid unallocated,unapproved candidate availability diagnostic
+Valid accuracy answer available,20512,20285,227,AIAcc belongs to five documented options; no trust-value breakdown computed,unapproved candidate availability diagnostic

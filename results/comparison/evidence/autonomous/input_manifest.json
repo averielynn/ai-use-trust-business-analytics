@@ -1,0 +1,127 @@
+{
+  "plan_version": "v0.4",
+  "assembled_utc": "2026-12-06T13:59:56.044263+00:00",
+  "scope": "Original frozen approved specification only; non-default analyses require separate authorization",
+  "data_commit": "9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7",
+  "question_bank_commit": "a66df96d66027d54576fa92f893f67036a29dcfd",
+  "independent_implementation_required": true,
+  "separate_fresh_chat_execution_authorization_required": true,
+  "files": {
+    "AGENTS.md": {
+      "sha256": "abd1355f1000d58caf7bfcf0cea297f826550086b68d0228c67207d461add004",
+      "bytes": 4349
+    },
+    "TASK.md": {
+      "sha256": "315da34fc0a0e0ad5505c46cf1b86e23f481089927b1a01504021f788efceec6",
+      "bytes": 3588
+    },
+    "data/instrument/AIAcc.yaml": {
+      "sha256": "be45c7ded96946fb40a5bd9e8d53ec43f4fa217ab2763dd2eb27faeb76953624",
+      "bytes": 378
+    },
+    "data/instrument/AISelect.yaml": {
+      "sha256": "ba16da1f0175fb6745d53971fbbe78aae8a502ff9bebab3ca3a531102742b1c9",
+      "bytes": 394
+    },
+    "data/instrument/AISent.yaml": {
+      "sha256": "d535d5b97155dbb980add1cc1a36690fa291ca756e88a6b05b8e14f7dd8fc40b",
+      "bytes": 353
+    },
+    "data/instrument/AITool.yaml": {
+      "sha256": "623a608c708cea4c0d4b391c2ccc355749859f6619b3039cc412d98b1fec466e",
+      "bytes": 1038
+    },
+    "data/instrument/DevType.yaml": {
+      "sha256": "43e38387975dd95d84ae1d941570b31f998233b646975e4dbec576ab95d7e376",
+      "bytes": 1302
+    },
+    "data/instrument/Employment.yaml": {
+      "sha256": "c81c720de72ed1f6224f84657f2ad2e25e0fc82a13cdd61ba6d181e286d300b5",
+      "bytes": 445
+    },
+    "data/instrument/MainBranch.yaml": {
+      "sha256": "127eea30d8709b831c9f10caac6f94c83b08ad14704c421a038abf857604a5d0",
+      "bytes": 668
+    },
+    "data/instrument/WorkExp.yaml": {
+      "sha256": "0020d3a6834ceb092d85b5c8b78dc9675e6a96ae3ea7a303258cd0b478ef754c",
+      "bytes": 390
+    },
+    "data/instrument/YearsCode.yaml": {
+      "sha256": "56d467b3304b3defeef8dc74f63a6448cf88945767e9864c0663d963f7f7200b",
+      "bytes": 360
+    },
+    "data/instrument/survey.yaml": {
+      "sha256": "4b375b4e58743032e1e3bba82388f0066474c65e2f52f09a1de6c33e906d109e",
+      "bytes": 6021
+    },
+    "data/raw/contents_DbCL_1.0.html": {
+      "sha256": "e9ab34adb10924a5f0c193cae878e55efead24926202f5c9d47bbf659bd242e9",
+      "bytes": 27881
+    },
+    "data/raw/data_ODbL_1.0.html": {
+      "sha256": "b8d8aebb21bf405f93f6e21bbf0d8f0a749844f9812ec58692f189add6402b47",
+      "bytes": 51176
+    },
+    "data/raw/official_code_LICENSE.md": {
+      "sha256": "95ddb1e63c06a1e972214ebd8c5843e2e69b6283edf8f1335b99da16cea7752f",
+      "bytes": 10794
+    },
+    "data/raw/results.csv": {
+      "sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+      "bytes": 140893245
+    },
+    "data/raw/results.csv.lfs-pointer.txt": {
+      "sha256": "4f6a740940ae67df9a5526c45dfb4ca1df125e89e3f4789d176fd025653012ef",
+      "bytes": 134
+    },
+    "data/raw/schema.csv": {
+      "sha256": "1d24951e04eab46c6f9fecef6ce8e6b32a0a14a3f0eecdcf62f70833a74b3ff8",
+      "bytes": 30403
+    },
+    "data/raw/schema.csv.lfs-pointer.txt": {
+      "sha256": "bbab6d7396c8a40c0fcfe91275dcb2e53caa1df4a08e88e05fdb7b90d165805a",
+      "bytes": 130
+    },
+    "data/raw/survey.pdf": {
+      "sha256": "358aa9acd9c7f5900849ddf1c90899df0367d626afd933d686caa1edfeeaf07f",
+      "bytes": 1069269
+    },
+    "data/raw/survey.pdf.lfs-pointer.txt": {
+      "sha256": "6cde2be19fdb5c0d907e17a2658d0a5b869cacdbf10c3b50235b3eeede93b95e",
+      "bytes": 132
+    },
+    "data/source_manifest.json": {
+      "sha256": "344f24ddb0cb0c99c23cf9159c854ad6746481b6a7be3f83d84cb212921d3e98",
+      "bytes": 10593
+    },
+    "requirements.txt": {
+      "sha256": "f74bb02a049c4fd5e6f1b458b210a16971b95fc02f0ea4bb9417e29a90b6f33f",
+      "bytes": 32
+    },
+    "spec/analysis_spec.md": {
+      "sha256": "402a71c8574c2e0fde5e54de038883521e11fbfb249f1b05b0a7e9c1a10e1655",
+      "bytes": 9351
+    },
+    "spec/approval_record.json": {
+      "sha256": "7d9dc9f8ab29a3ae6e1e18a86f79f5522c9eb4f00a7a527040283d5fb2959493",
+      "bytes": 996
+    },
+    "spec/data_dictionary.md": {
+      "sha256": "2d9f463117b231d429b80e10970fc5dfe3b0f388e9926d7a8660e721d2e65bba",
+      "bytes": 4134
+    },
+    "spec/role_mapping.csv": {
+      "sha256": "79a2746bb28746f2bfa23241629e4741ead3ccc5a6f4bca402a90b848cdec5e7",
+      "bytes": 1555
+    }
+  },
+  "optional_files": {
+    "data/raw/results.csv.lfs-pointer.txt": "present",
+    "data/raw/schema.csv.lfs-pointer.txt": "present",
+    "data/raw/survey.pdf.lfs-pointer.txt": "present",
+    "tools/download_sources.py": "absent"
+  },
+  "manifest_self_hash": "Stored outside the independent package; this manifest does not hash itself",
+  "respondent_data_local_only": true
+}

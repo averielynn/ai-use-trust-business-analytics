@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-04T21:19:50.218640+00:00",
+  "verification_kind": "document/source consistency check, not statistical analysis or human verification",
+  "source_definition": {
+    "schema_file": "data/raw/schema.csv",
+    "qname": "WorkExp",
+    "qid": "QID14",
+    "physical_record_end_line": 56,
+    "pdf_page": 6,
+    "official_question_bank_member": "questions/education-career/WorkExp.yaml"
+  },
+  "candidate_boundaries_approved": false,
+  "primary_analysis_run": false,
+  "numerical_recalculation_needed": false,
+  "current_document_sha256": {
+    "AGENTS.md": "2b9605243b8fa27ba6e9a1aec3a376b1421bb4a7aeaa7af2db4add676c13d954",
+    "plan.md": "0fadac5453805dd202e2ca553c1646d8592bfce3e7f27d89283e71e13bfb4da5",
+    "README.md": "b0afd50b85f1c7ba59ec5bd181a0c53f2162dfe28bc1960b7e9bf4922bcb4b29",
+    "data/README.md": "8c6a398070a43acd10cc93ca7b3986d4b2bb4d18ab50b6bd0f1b5dd0885fb2bc",
+    "reports/intake_report.md": "1d31527b12179a9f5510da730b7ba29378cf4e5ce7d161742b41966ee03cd6cd",
+    "mistakes.md": "b0e9b7a5640ae938434939880d7925e959a82f90eb4e9d07a616c8767921cafb",
+    "notes/handoff.md": "2c84d11cc38040a579b06f9ab7794df5d542428e43a3423ecf7c17ecefc96518",
+    "notes/terminology.md": "dee3ca2d1e6c1c8ce31580c8d60a0ce488916e2301a2477b403ab67c7fc4f87d",
+    "notes/decisions.md": "209cdc42380e1effedaec5ec251af28b3311f472040deee914de4961a40ba0e2"
+  },
+  "note": "scope_revision_audit.json contains hashes at the migration step; these final hashes also include subsequent documentation index/log additions."
+}

@@ -1,0 +1,109 @@
+analysis,band,category,count,denominator,proportion,origin
+primary_three_category,Overall,Trust,7765,20285,0.38279516884397335,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,Overall,Neutral,4804,20285,0.23682524032536356,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,Overall,Distrust,7716,20285,0.38037959083066303,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,<5 (recorded 1-4),Trust,1604,4146,0.3868789194404245,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,<5 (recorded 1-4),Neutral,1019,4146,0.24577906415822479,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,<5 (recorded 1-4),Distrust,1523,4146,0.3673420164013507,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,5 to <10,Trust,1814,4688,0.3869453924914676,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,5 to <10,Neutral,1115,4688,0.23784129692832764,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,5 to <10,Distrust,1759,4688,0.3752133105802048,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,10+,Trust,4347,11451,0.37961750065496463,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,10+,Neutral,2670,11451,0.23316740895991617,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+primary_three_category,10+,Distrust,4434,11451,0.3872150903851192,"Audit-derived from sealed Workflow five-level table, not a historically emitted Workflow companion"
+sensitivity_1_daily_weekly,Overall,Highly trust,633,17094,0.037030537030537033,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Somewhat trust,6648,17094,0.3889083889083889,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Neither trust nor distrust,4194,17094,0.24534924534924535,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Somewhat distrust,4044,17094,0.23657423657423657,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Highly distrust,1575,17094,0.09213759213759214,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Highly trust,141,3619,0.03896103896103896,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Somewhat trust,1389,3619,0.3838076816800221,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Neither trust nor distrust,912,3619,0.2520033158331031,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Somewhat distrust,879,3619,0.2428847747996684,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Highly distrust,298,3619,0.08234318872616744,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Highly trust,142,3926,0.03616912888436067,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Somewhat trust,1556,3926,0.39633214467651556,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Neither trust nor distrust,969,3926,0.2468160978094753,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Somewhat distrust,894,3926,0.22771268466632705,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Highly distrust,365,3926,0.09296994396332145,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Highly trust,350,9549,0.03665305267567284,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Somewhat trust,3703,9549,0.3877892973086187,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Neither trust nor distrust,2313,9549,0.24222431668237512,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Somewhat distrust,2271,9549,0.23782595036129436,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Highly distrust,912,9549,0.09550738297203895,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Trust,7281,17094,0.42593892593892596,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Neutral,4194,17094,0.24534924534924535,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,Overall,Distrust,5619,17094,0.3287118287118287,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Trust,1530,3619,0.4227687206410611,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Neutral,912,3619,0.2520033158331031,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,<5 (recorded 1-4),Distrust,1177,3619,0.3252279635258359,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Trust,1698,3926,0.4325012735608762,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Neutral,969,3926,0.2468160978094753,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,5 to <10,Distrust,1259,3926,0.32068262862964847,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Trust,4053,9549,0.42444234998429153,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Neutral,2313,9549,0.24222431668237512,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_1_daily_weekly,10+,Distrust,3183,9549,0.3333333333333333,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Highly trust,464,11124,0.041711614527148506,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Somewhat trust,4590,11124,0.41262135922330095,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Neither trust nor distrust,2574,11124,0.2313915857605178,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Somewhat distrust,2499,11124,0.22464940668824163,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Highly distrust,997,11124,0.08962603380079108,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Highly trust,98,2249,0.04357492218763895,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Somewhat trust,932,2249,0.4144064028457092,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Neither trust nor distrust,551,2249,0.2449977767896843,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Somewhat distrust,487,2249,0.21654068474877725,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Highly distrust,181,2249,0.08048021342819031,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Highly trust,99,2562,0.03864168618266979,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Somewhat trust,1068,2562,0.4168618266978923,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Neither trust nor distrust,575,2562,0.22443403590944574,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Somewhat distrust,573,2562,0.22365339578454332,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Highly distrust,247,2562,0.09640905542544886,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Highly trust,267,6313,0.04229367970853794,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Somewhat trust,2590,6313,0.41026453350229686,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Neither trust nor distrust,1448,6313,0.22936797085379376,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Somewhat distrust,1439,6313,0.22794234120069698,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Highly distrust,569,6313,0.09013147473467448,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Trust,5054,11124,0.45433297375044945,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Neutral,2574,11124,0.2313915857605178,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,Overall,Distrust,3496,11124,0.3142754404890327,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Trust,1030,2249,0.45798132503334815,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Neutral,551,2249,0.2449977767896843,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,<5 (recorded 1-4),Distrust,668,2249,0.29702089817696753,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Trust,1167,2562,0.45550351288056207,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Neutral,575,2562,0.22443403590944574,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,5 to <10,Distrust,820,2562,0.3200624512099922,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Trust,2857,6313,0.4525582132108348,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Neutral,1448,6313,0.22936797085379376,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_2_writing_code,10+,Distrust,2008,6313,0.31807381593537143,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Highly trust,653,20281,0.03219762339135151,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Somewhat trust,7110,20281,0.35057442926877375,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Neither trust nor distrust,4803,20281,0.23682264188156402,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Somewhat distrust,5256,20281,0.25915881859868845,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Highly distrust,2459,20281,0.1212464868596223,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Highly trust,144,4146,0.03473227206946455,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Somewhat trust,1460,4146,0.35214664737095996,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Neither trust nor distrust,1019,4146,0.24577906415822479,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Somewhat distrust,1085,4146,0.2616980221900627,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Highly distrust,438,4146,0.10564399421128799,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Highly trust,146,4688,0.03114334470989761,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Somewhat trust,1668,4688,0.35580204778157,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Neither trust nor distrust,1115,4688,0.23784129692832764,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Somewhat distrust,1169,4688,0.24936006825938567,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Highly distrust,590,4688,0.12585324232081913,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Highly trust,363,11447,0.031711365423255,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Somewhat trust,3982,11447,0.34786406918843366,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Neither trust nor distrust,2669,11447,0.23316152703765178,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Somewhat distrust,3002,11447,0.2622521184589849,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Highly distrust,1431,11447,0.12501091989167468,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Trust,7763,20281,0.38277205266012526,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Neutral,4803,20281,0.23682264188156402,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,Overall,Distrust,7715,20281,0.38040530545831075,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Trust,1604,4146,0.3868789194404245,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Neutral,1019,4146,0.24577906415822479,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,<5 (recorded 1-4),Distrust,1523,4146,0.3673420164013507,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Trust,1814,4688,0.3869453924914676,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Neutral,1115,4688,0.23784129692832764,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,5 to <10,Distrust,1759,4688,0.3752133105802048,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Trust,4345,11447,0.37957543461168863,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Neutral,2669,11447,0.23316152703765178,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output
+sensitivity_3_at_most_60,10+,Distrust,4433,11447,0.38726303835065956,Audit raw-source reconstruction of approved restriction; NOT original Workflow C distribution output

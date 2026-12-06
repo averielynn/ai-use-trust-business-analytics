@@ -1,0 +1,7 @@
+step,before,after,excluded,reason,status
+all_public_rows,49191,49191,0,Source rows; no restriction,"provisional eligibility diagnostic, not approved sample"
+professional_identity,49191,37467,11724,MainBranch exactly equals professional developer identity,"provisional eligibility diagnostic, not approved sample"
+professional_current_ai,37467,21034,16433,"AISelect is daily, weekly, or monthly/infrequent current use","provisional eligibility diagnostic, not approved sample"
+valid_accuracy_response,21034,20775,259,AIAcc is one of the five explicit scale labels,"provisional eligibility diagnostic, not approved sample"
+valid_work_experience,20775,20285,490,WorkExp is integer 1-100 as specified by archived instrument,"provisional eligibility diagnostic, not approved sample"
+role_observed_after_primary_eligibility,20285,20285,0,DevType observed; supplementary role analysis only,"provisional eligibility diagnostic, not approved sample"

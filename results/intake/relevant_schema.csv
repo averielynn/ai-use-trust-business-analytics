@@ -1,0 +1,11 @@
+qid,qname,question,type,sub,sq_id
+QID3,MainBranch,Are you someone who writes code? Please select one of the following options that best describes you today.,MC,NA,NA
+QID4,Age,What is your age?,MC,NA,NA
+QID7,Employment,Which of the following best describes your current employment status?<br>,MC,NA,NA
+QID14,WorkExp,"How many years of professional work experience do you have? Please round to the nearest whole number, excluding any decimal points.  If your answer is '0', please leave blank.",TE,NA,NA
+QID13,YearsCode,"Including any education, how many years have you been coding in total?  Please round to the nearest whole number, excluding any decimal points.",TE,NA,NA
+QID15,DevType,Which of the following describes your current job or the job you had for the most time in the past year?,MC,NA,NA
+QID78,AISelect,Do you currently use AI tools in your development process?,MC,NA,NA
+QID79,AISent,How favorable is your stance on using AI tools as part of your development workflow?,MC,NA,NA
+QID80,AIAcc,How much do you trust the accuracy of the output from AI tools as part of your development workflow?,MC,NA,NA
+QID82,AITool,Which parts of your development workflow are you currently integrating into AI or using AI tools to accomplish or plan to use AI to accomplish over the next 3 - 5 years?  Please select one for each scenario.,Matrix,NA,NA

@@ -1,0 +1,8 @@
+branch,step,before,after,excluded,reason,producer
+primary,read_source,49191,49191,0,"Original rows; selected columns only, no row loss",src/workflow/10_prepare_sample.py
+primary,professional_identity,49191,37467,11724,Exact MainBranch professional identity,src/workflow/10_prepare_sample.py
+primary,current_use,37467,21034,16433,Three actual-use AISelect labels,src/workflow/10_prepare_sample.py
+primary,valid_AIAcc,21034,20775,259,Five valid accuracy-trust answers; no category count,src/workflow/10_prepare_sample.py
+primary,valid_WorkExp,20775,20285,490,Recorded finite integer WorkExp 1-100; no zero imputation,src/workflow/10_prepare_sample.py
+missingness_base,current_professionals,21034,21034,0,Same current-professional pool as primary flow,src/workflow/10_prepare_sample.py
+missingness_base,valid_WorkExp_keep_missing_AIAcc,21034,20512,522,Keep missing AIAcc; valid recorded WorkExp only,src/workflow/10_prepare_sample.py

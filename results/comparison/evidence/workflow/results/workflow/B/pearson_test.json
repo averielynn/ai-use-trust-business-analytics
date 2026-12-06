@@ -1,0 +1,48 @@
+{
+  "method": "Pearson chi-square independence, 3 x 2, no continuity correction",
+  "columns": [
+    "explicit distrust",
+    "not explicit distrust"
+  ],
+  "groups": [
+    "<5 (recorded 1-4)",
+    "5 to <10",
+    "10+"
+  ],
+  "observed": [
+    [
+      1523,
+      2623
+    ],
+    [
+      1759,
+      2929
+    ],
+    [
+      4434,
+      7017
+    ]
+  ],
+  "expected": [
+    [
+      1577.053783583929,
+      2568.946216416071
+    ],
+    [
+      1783.2195218141485,
+      2904.7804781858517
+    ],
+    [
+      4355.726694601923,
+      7095.273305398077
+    ]
+  ],
+  "all_expected_ge_5": true,
+  "min_expected": 1577.053783583929,
+  "statistic": 5.791024913812064,
+  "df": 2,
+  "p_value": 0.0552706939872406,
+  "alpha": 0.05,
+  "reject_equal_proportions": false,
+  "test_count": 1
+}

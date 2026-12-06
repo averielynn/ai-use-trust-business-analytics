@@ -1,0 +1,10 @@
+{
+  "contrast": "10+ minus <5 (recorded 1-4)",
+  "difference": 0.019873073983768474,
+  "difference_percentage_points": 1.9873073983768474,
+  "newcombe95_lower": 0.0026200859930719245,
+  "newcombe95_upper": 0.03695553102945392,
+  "newcombe95_lower_percentage_points": 0.26200859930719245,
+  "newcombe95_upper_percentage_points": 3.6955531029453916,
+  "method": "Newcombe unpaired hybrid-score method 10, without continuity correction; combines two Wilson intervals using root-sum-of-squares, not direct endpoint subtraction"
+}

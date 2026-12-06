@@ -1,0 +1,26 @@
+{
+  "producer": "src/workflow/15_verify_C_from_source.py",
+  "recorded_utc": "2026-12-06T12:59:02.243630+00:00",
+  "status": "PASSED",
+  "type": "Separately written source reconstruction in SAME context; not human or Autonomous verification",
+  "source_row_flow": {
+    "source": 49191,
+    "professional": 37467,
+    "current_professional": 21034,
+    "valid_WorkExp_base": 20512,
+    "primary": 20285
+  },
+  "row_flow_reason": "Professional identity -> three current-use labels -> integer WorkExp 1-100 -> five valid AIAcc; alternate diagnostic order has same final eligibility",
+  "primary_writing_selection": {
+    "current": 11124,
+    "noncurrent": 7645,
+    "unknown": 1516
+  },
+  "all_role_counts_numerators_and_constituents_match": true,
+  "all_three_sensitivity_counts_estimates_intervals_contrasts_match": true,
+  "missing_AIAcc_bounds_match": true,
+  "all_C_row_flows_match": true,
+  "zero_extra_hypothesis_tests": true,
+  "code_sha256": "22e94fa84225508bc96cb47a051aaea4077401b358aaf1b97ce9827f6a4a5097",
+  "human_verification": "PENDING"
+}

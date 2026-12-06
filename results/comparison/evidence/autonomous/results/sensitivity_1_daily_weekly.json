@@ -1,0 +1,264 @@
+{
+  "producer": "src/01_analyze.py",
+  "analysis": "sensitivity_1_daily_weekly",
+  "band_estimates": [
+    {
+      "band": "<5 (recorded 1-4)",
+      "distrust_n": 1177,
+      "valid_n": 3619,
+      "proportion": 0.3252279635258359,
+      "wilson_95_low": 0.31015772920647194,
+      "wilson_95_high": 0.340668834865205
+    },
+    {
+      "band": "5 to <10",
+      "distrust_n": 1259,
+      "valid_n": 3926,
+      "proportion": 0.32068262862964847,
+      "wilson_95_low": 0.3062641940463208,
+      "wilson_95_high": 0.3354516322143835
+    },
+    {
+      "band": "10+",
+      "distrust_n": 3183,
+      "valid_n": 9549,
+      "proportion": 0.3333333333333333,
+      "wilson_95_low": 0.3239469887463394,
+      "wilson_95_high": 0.34285372037032336
+    }
+  ],
+  "extreme_contrast": {
+    "definition": "p(10+) - p(<5), percentage points",
+    "difference_pp": 0.8105369807497431,
+    "newcombe_95_low_pp": -0.9964604526317765,
+    "newcombe_95_high_pp": 2.593090575384762
+  },
+  "five_category_distribution": [
+    {
+      "band": "Overall",
+      "category": "Highly trust",
+      "n": 633,
+      "denominator": 17094,
+      "proportion": 0.037030537030537033
+    },
+    {
+      "band": "Overall",
+      "category": "Somewhat trust",
+      "n": 6648,
+      "denominator": 17094,
+      "proportion": 0.3889083889083889
+    },
+    {
+      "band": "Overall",
+      "category": "Neither trust nor distrust",
+      "n": 4194,
+      "denominator": 17094,
+      "proportion": 0.24534924534924535
+    },
+    {
+      "band": "Overall",
+      "category": "Somewhat distrust",
+      "n": 4044,
+      "denominator": 17094,
+      "proportion": 0.23657423657423657
+    },
+    {
+      "band": "Overall",
+      "category": "Highly distrust",
+      "n": 1575,
+      "denominator": 17094,
+      "proportion": 0.09213759213759214
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Highly trust",
+      "n": 141,
+      "denominator": 3619,
+      "proportion": 0.03896103896103896
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Somewhat trust",
+      "n": 1389,
+      "denominator": 3619,
+      "proportion": 0.3838076816800221
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Neither trust nor distrust",
+      "n": 912,
+      "denominator": 3619,
+      "proportion": 0.2520033158331031
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Somewhat distrust",
+      "n": 879,
+      "denominator": 3619,
+      "proportion": 0.2428847747996684
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Highly distrust",
+      "n": 298,
+      "denominator": 3619,
+      "proportion": 0.08234318872616744
+    },
+    {
+      "band": "5 to <10",
+      "category": "Highly trust",
+      "n": 142,
+      "denominator": 3926,
+      "proportion": 0.03616912888436067
+    },
+    {
+      "band": "5 to <10",
+      "category": "Somewhat trust",
+      "n": 1556,
+      "denominator": 3926,
+      "proportion": 0.39633214467651556
+    },
+    {
+      "band": "5 to <10",
+      "category": "Neither trust nor distrust",
+      "n": 969,
+      "denominator": 3926,
+      "proportion": 0.2468160978094753
+    },
+    {
+      "band": "5 to <10",
+      "category": "Somewhat distrust",
+      "n": 894,
+      "denominator": 3926,
+      "proportion": 0.22771268466632705
+    },
+    {
+      "band": "5 to <10",
+      "category": "Highly distrust",
+      "n": 365,
+      "denominator": 3926,
+      "proportion": 0.09296994396332145
+    },
+    {
+      "band": "10+",
+      "category": "Highly trust",
+      "n": 350,
+      "denominator": 9549,
+      "proportion": 0.03665305267567284
+    },
+    {
+      "band": "10+",
+      "category": "Somewhat trust",
+      "n": 3703,
+      "denominator": 9549,
+      "proportion": 0.3877892973086187
+    },
+    {
+      "band": "10+",
+      "category": "Neither trust nor distrust",
+      "n": 2313,
+      "denominator": 9549,
+      "proportion": 0.24222431668237512
+    },
+    {
+      "band": "10+",
+      "category": "Somewhat distrust",
+      "n": 2271,
+      "denominator": 9549,
+      "proportion": 0.23782595036129436
+    },
+    {
+      "band": "10+",
+      "category": "Highly distrust",
+      "n": 912,
+      "denominator": 9549,
+      "proportion": 0.09550738297203895
+    }
+  ],
+  "three_category_distribution": [
+    {
+      "band": "Overall",
+      "category": "Trust",
+      "n": 7281,
+      "denominator": 17094,
+      "proportion": 0.42593892593892596
+    },
+    {
+      "band": "Overall",
+      "category": "Neutral",
+      "n": 4194,
+      "denominator": 17094,
+      "proportion": 0.24534924534924535
+    },
+    {
+      "band": "Overall",
+      "category": "Distrust",
+      "n": 5619,
+      "denominator": 17094,
+      "proportion": 0.3287118287118287
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Trust",
+      "n": 1530,
+      "denominator": 3619,
+      "proportion": 0.4227687206410611
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Neutral",
+      "n": 912,
+      "denominator": 3619,
+      "proportion": 0.2520033158331031
+    },
+    {
+      "band": "<5 (recorded 1-4)",
+      "category": "Distrust",
+      "n": 1177,
+      "denominator": 3619,
+      "proportion": 0.3252279635258359
+    },
+    {
+      "band": "5 to <10",
+      "category": "Trust",
+      "n": 1698,
+      "denominator": 3926,
+      "proportion": 0.4325012735608762
+    },
+    {
+      "band": "5 to <10",
+      "category": "Neutral",
+      "n": 969,
+      "denominator": 3926,
+      "proportion": 0.2468160978094753
+    },
+    {
+      "band": "5 to <10",
+      "category": "Distrust",
+      "n": 1259,
+      "denominator": 3926,
+      "proportion": 0.32068262862964847
+    },
+    {
+      "band": "10+",
+      "category": "Trust",
+      "n": 4053,
+      "denominator": 9549,
+      "proportion": 0.42444234998429153
+    },
+    {
+      "band": "10+",
+      "category": "Neutral",
+      "n": 2313,
+      "denominator": 9549,
+      "proportion": 0.24222431668237512
+    },
+    {
+      "band": "10+",
+      "category": "Distrust",
+      "n": 3183,
+      "denominator": 9549,
+      "proportion": 0.3333333333333333
+    }
+  ]
+}

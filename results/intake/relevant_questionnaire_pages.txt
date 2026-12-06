@@ -1,0 +1,224 @@
+PAGE 1
+Qualiﬁcations
+Welcome to the 2025 Stack Overﬂow Developer Survey
+This is the 15th Annual Stack Overﬂow Developer Survey, the
+longest-running and most comprehensive study of those
+who code.  For a decade and a half, the insights gathered
+from your responses have profoundly shaped the global
+developer community's understanding of the technology
+landscape, inﬂuencing tools, careers, and the industry at
+large.  This anonymous survey is designed to capture a
+snapshot of the developer experience in 2025.
+By proceeding, you contribute to a invaluable body of
+knowledge that is available to developers worldwide.  We've
+structured the survey to respect your time, taking
+approximately 15 - 18 minutes to complete.  There are two
+screening questions to make sure you meet a few basic
+qualiﬁcations.  Most questions are not required and we
+have done our best to keep required questions to a
+minimum.  You can take as much time as you need, we
+encourage you to ﬁnish this survey in one sitting so that you
+get a chance to answer all questions.  After 72 hours, your
+answers will be recorded if you do not get a chance to read
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=U… 1/62
+
+PAGE 3
+Are you someone who writes code? Please select one of
+the following options that best describes you today.
+What is your age?
+I am a developer by profession
+I am not primarily a developer, but I write code sometimes as part of my
+work/studies
+I used to be a developer by profession, but no longer am
+I am learning to code
+I code primarily as a hobby
+I work with developers or my work supports developers but am not a
+developer by profession
+None of these
+Under 18 years old
+18-24 years old
+25-34 years old
+35-44 years old
+45-54 years old
+55-64 years old
+65 years or older
+Prefer not to say
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=U… 3/62
+
+PAGE 4
+You consent to providing your information to help us
+stay privacy compliant
+Your participation in this survey is completely anonymous.
+As in previous years, anonymized results of the survey will
+be made publicly available under the Open Database
+License, where anyone can download and analyze the data.
+On that note, throughout the survey, certain answers you
+and your peers give will be treated as personally
+identiﬁable information, and therefore kept out of the
+anonymized results ﬁle. The information gathered via this
+survey is made available to the public in the spirit of
+community which Stack Overﬂow was founded and to
+serve as a resource for everyone who codes.  More about
+the importance of privacy at Stack Overﬂow is available to
+read on our website.
+By selecting "I agree" and submitting this survey, you
+acknowledge that you voluntarily consent to your
+anonymous answers being made publicly available.
+Education + Career
+I agree
+I do not agree (selecting this will end the survey)
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=U… 4/62
+
+PAGE 6
+Which of the following additional activities are you
+currently engaged in?
+How many years of professional work experience do you
+have? Please round to the nearest whole number, excluding
+any decimal points.  If your answer is '0', please leave blank.
+Did you begin learning to code or learn a new coding
+skill/programming language in the last year?
+Attending school (full-time)
+Attending school (part-time)
+Engaged in paid work (less than 10 hours per week)
+Engaged in paid work (10-19 hours per week)
+Engaged in paid work (20-29 hours per week)
+Transitioning to retirement (gradually reducing work hours)
+Volunteering (regularly)
+Caring for dependents (children, elderly, etc.)
+None of the above
+Yes, I am new to coding or currently a student
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=U… 6/62
+
+PAGE 9
+Including any education, how many years have you been
+coding in total?  Please round to the nearest whole number,
+excluding any decimal points.
+Which of the following describes your current job or the job
+you had for the most time in the past year?
+Other (please specify):
+Academic researcher
+AI/ML engineer
+Applied scientist
+Architect, software or solutions
+Cloud infrastructure engineer
+Cybersecurity or InfoSec professional
+Data engineer
+Data or business analyst
+Data scientist
+Database administrator or engineer
+Developer, AI apps or physical AI
+Developer, back-end
+Developer, desktop or enterprise applications
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=U… 9/62
+
+PAGE 10
+Approximately how many people are employed by your
+employer?  This should only include your primary company,
+and if there was more than one employer please consider
+Developer, embedded applications or devices
+Developer, front-end
+Developer, full-stack
+Developer, game or graphics
+Developer, mobile
+Developer, QA or test
+DevOps engineer or professional
+Engineering manager
+Financial analyst or engineer
+Founder, technology or otherwise
+Product manager
+Project manager
+Retired
+Senior executive (C-suite, VP, etc.)
+Student
+Support engineer or analyst
+System administrator
+UX, Research Ops or UI design professional
+Other (please specify):
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=… 10/62
+
+PAGE 48
+AI + AI Agents
+Do you currently use AI tools in your development process?
+How favorable is your stance on using AI tools as part of
+your development workﬂow?
+How much do you trust the accuracy of the output from AI
+Yes, I use AI tools daily
+Yes, I use AI tools weekly
+Yes, I use AI tools monthly or infrequently
+No, but I plan to soon
+No, and I don't plan to
+Very favorable
+Favorable
+Indifferent
+Unfavorable
+Very unfavorable
+Unsure
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=… 48/62
+
+PAGE 49
+tools as part of your development workﬂow?
+How well do the AI tools you use in your development
+workﬂow handle complex tasks?
+Which parts of your development workﬂow are you
+currently integrating into AI or using AI tools to accomplish
+or plan to use AI to accomplish over the next 3 - 5 years? 
+Please select one for each scenario.
+Highly trust
+Somewhat trust
+Neither trust nor distrust
+Somewhat distrust
+Highly distrust
+Very well at handling complex tasks
+Good, but not great at handling complex tasks
+Neither good or bad at handling complex tasks
+Bad at handling complex tasks
+Very poor at handling complex tasks
+I don't use AI tools for complex tasks / I don't know
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=… 49/62
+
+PAGE 50
+When using AI tools, which of the following problems or
+    
+Currently
+mostly AI
+Currently
+partially AI
+Plan to
+mostly
+use AI
+Plan to
+partially
+use AI
+Don't
+plan to
+use AI for
+this task
+Documenting code   
+Deployment and monitoring   
+Creating or maintaining
+documentation   
+Testing code   
+Learning about a codebase   
+Generating content or
+synthetic data   
+Search for answers   
+Writing code   
+Predictive analytics   
+Debugging or ﬁxing code   
+Committing and reviewing
+code   
+Project planning   
+Learning new concepts or
+technologies   
+Other (write in):
+  
+7/31/25, 9:30 AM Qualtrics Survey Software
+https://stackoverﬂow.pdx1.qualtrics.com/Q/EditSection/Blocks/Ajax/GetSurveyPrintPreview?ContextSurveyID=SV_1MNG2CYTY2AzkAm&ContextLibraryID=… 50/62

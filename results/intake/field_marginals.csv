@@ -1,0 +1,66 @@
+population,field,value,n
+all_public_rows,MainBranch,I am a developer by profession,37467
+all_public_rows,MainBranch,"I am not primarily a developer, but I write code sometimes as part of my work/studies",4894
+all_public_rows,MainBranch,I am learning to code,2585
+all_public_rows,MainBranch,I code primarily as a hobby,1924
+all_public_rows,MainBranch,"I used to be a developer by profession, but no longer am",1325
+all_public_rows,MainBranch,I work with developers or my work supports developers but am not a developer by profession,996
+all_public_rows,Employment,Employed,33750
+all_public_rows,Employment,"Independent contractor, freelancer, or self-employed",6708
+all_public_rows,Employment,Student,4428
+all_public_rows,Employment,Not employed,2227
+all_public_rows,Employment,[MISSING],852
+all_public_rows,Employment,Retired,708
+all_public_rows,Employment,I prefer not to say,518
+all_public_rows,DevType,"Developer, full-stack",12351
+all_public_rows,DevType,"Developer, back-end",6453
+all_public_rows,DevType,[MISSING],5511
+all_public_rows,DevType,Student,3008
+all_public_rows,DevType,"Architect, software or solutions",2684
+all_public_rows,DevType,"Developer, front-end",1974
+all_public_rows,DevType,"Developer, desktop or enterprise applications",1919
+all_public_rows,DevType,Other (please specify):,1825
+all_public_rows,DevType,"Developer, mobile",1391
+all_public_rows,DevType,"Developer, embedded applications or devices",1274
+all_public_rows,DevType,Academic researcher,1131
+all_public_rows,DevType,Engineering manager,1068
+all_public_rows,DevType,DevOps engineer or professional,1053
+all_public_rows,DevType,Data engineer,770
+all_public_rows,DevType,AI/ML engineer,677
+all_public_rows,DevType,Data scientist,574
+all_public_rows,DevType,"Senior executive (C-suite, VP, etc.)",528
+all_public_rows,DevType,System administrator,480
+all_public_rows,DevType,Retired,458
+all_public_rows,DevType,"Developer, game or graphics",451
+all_public_rows,DevType,Cloud infrastructure engineer,441
+all_public_rows,DevType,"Founder, technology or otherwise",431
+all_public_rows,DevType,Cybersecurity or InfoSec professional,370
+all_public_rows,DevType,Data or business analyst,351
+all_public_rows,DevType,"Developer, QA or test",343
+all_public_rows,DevType,Project manager,302
+all_public_rows,DevType,Applied scientist,297
+all_public_rows,DevType,Support engineer or analyst,251
+all_public_rows,DevType,"Developer, AI apps or physical AI",236
+all_public_rows,DevType,Product manager,205
+all_public_rows,DevType,Database administrator or engineer,175
+all_public_rows,DevType,"UX, Research Ops or UI design professional",115
+all_public_rows,DevType,Financial analyst or engineer,94
+all_public_rows,AISelect,"Yes, I use AI tools daily",15883
+all_public_rows,AISelect,[MISSING],15471
+all_public_rows,AISelect,"Yes, I use AI tools weekly",5958
+all_public_rows,AISelect,"No, and I don't plan to",5454
+all_public_rows,AISelect,"Yes, I use AI tools monthly or infrequently",4628
+all_public_rows,AISelect,"No, but I plan to soon",1797
+all_public_rows,AIAcc,[MISSING],15894
+all_public_rows,AIAcc,Somewhat trust,9869
+all_public_rows,AIAcc,Somewhat distrust,8685
+all_public_rows,AIAcc,Neither trust nor distrust,7162
+all_public_rows,AIAcc,Highly distrust,6533
+all_public_rows,AIAcc,Highly trust,1048
+all_public_rows,AISent,[MISSING],15724
+all_public_rows,AISent,Favorable,12311
+all_public_rows,AISent,Very favorable,7677
+all_public_rows,AISent,Indifferent,5880
+all_public_rows,AISent,Unfavorable,3621
+all_public_rows,AISent,Very unfavorable,3219
+all_public_rows,AISent,Unsure,759

@@ -1,0 +1,28 @@
+{
+  "producer": "src/workflow/14_roles_sensitivities.py",
+  "status": "PASSED",
+  "primary_rows": 20285,
+  "missingness_base_rows": 20512,
+  "role_single_membership": true,
+  "role_mapping_reconciles": true,
+  "task_diagnostics_base": {
+    "any_task_status_conflict": 0,
+    "writing_code_conflict": 0,
+    "writing_code_current": 11146,
+    "writing_code_noncurrent_recorded": 7655,
+    "writing_code_unknown": 1711
+  },
+  "selection_diagnostics_primary": {
+    "current_writing_code": {
+      "included_current": 11124,
+      "excluded_recorded_noncurrent": 7645,
+      "excluded_unknown": 1516
+    }
+  },
+  "missing_bounds_four_corner_check": true,
+  "input_hashes_verified_before_after": true,
+  "new_hypothesis_tests": 0,
+  "regressions": 0,
+  "human_verification": "PENDING",
+  "verification_type": "Same-context automated checks, not independent human or Autonomous verification"
+}

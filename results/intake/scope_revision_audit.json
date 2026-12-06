@@ -1,0 +1,91 @@
+{
+  "producer": "src/04_apply_scope_revision.py",
+  "recorded_utc": "2026-12-04T21:18:17.200864+00:00",
+  "authorization": "User explicitly authorized WorkExp construct and title correction, not main analysis",
+  "title": "AI Use and Trust Among Professional Developers: Differences by Professional Work Experience and Role",
+  "WorkExp_label": "Professional work experience (years)",
+  "official_schema": {
+    "qid": "QID14",
+    "qname": "WorkExp",
+    "question": "How many years of professional work experience do you have? Please round to the nearest whole number, excluding any decimal points.  If your answer is '0', please leave blank.",
+    "type": "TE",
+    "sub": "NA",
+    "sq_id": "NA",
+    "schema_physical_line_end": 56
+  },
+  "questionnaire_pdf_page": 6,
+  "question_bank_evidence": {
+    "archive_member": "Survey-a66df96d66027d54576fa92f893f67036a29dcfd/questions/education-career/WorkExp.yaml",
+    "sha256": "0020d3a6834ceb092d85b5c8b78dc9675e6a96ae3ea7a303258cd0b478ef754c",
+    "text": "# yaml-language-server: $schema=../question.schema.json\nquestion:\n  id: WorkExp\n  version: '2025.1'\n  title: How many years of professional work experience do you have? Please round to the nearest whole number, excluding any decimal points.  If your answer is '0', please leave blank.\n  type: free_text\n  required: false\n  lines: single\n  validate:\n    type: number\n    min: 1\n    max: 100\n"
+  },
+  "YearsCodePro_present": false,
+  "raw_sources_unchanged": true,
+  "intake_code_hashes_before": {
+    "src/00_acquire.py": "2620112a35ce821be0311af8d7ba4e0b6d720b6b9c3a5df7e0f057165492d2ec",
+    "src/02_inspect_questionnaire.py": "9af49c1de751b38317ff43a66a9c9b16bb135ea57fd17e064adff2545d4351ba",
+    "src/03_verify_intake.py": "d1f0a30ecb9328c786068a5725b4f766d800c5aa1a65da04f563ee0627c4d73f",
+    "src/01_audit_sources.py": "36e4d659834d7ad04b90793fc51b00069e80bfbc6483a24e818d8ea9ec70f308"
+  },
+  "intake_code_hashes_after": {
+    "src/00_acquire.py": "2620112a35ce821be0311af8d7ba4e0b6d720b6b9c3a5df7e0f057165492d2ec",
+    "src/02_inspect_questionnaire.py": "9af49c1de751b38317ff43a66a9c9b16bb135ea57fd17e064adff2545d4351ba",
+    "src/03_verify_intake.py": "d1f0a30ecb9328c786068a5725b4f766d800c5aa1a65da04f563ee0627c4d73f",
+    "src/01_audit_sources.py": "36e4d659834d7ad04b90793fc51b00069e80bfbc6483a24e818d8ea9ec70f308"
+  },
+  "intake_code_changed": false,
+  "recalculation_performed": false,
+  "sample_changed": false,
+  "models_changed": false,
+  "primary_analysis_outputs": {
+    "workflow": [],
+    "autonomous": [],
+    "verification": []
+  },
+  "candidate_band_proposal_changed": "four unapproved bands superseded by three user-suggested unapproved bands",
+  "estimation_bias_established": false,
+  "documents": [
+    {
+      "path": "plan.md",
+      "before_sha256": "ffcec153f2b7def935f5bcdba3b72c7c22fce916628c8900c764b7a88a0890bd",
+      "after_sha256": "0fadac5453805dd202e2ca553c1646d8592bfce3e7f27d89283e71e13bfb4da5",
+      "snapshot_status": "superseded draft"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "1946e0213983b1360c15f8d8f4827262378e58289294c81b2c303faf9d836180",
+      "after_sha256": "4d2da681a051711132eca3316ed7943e29c2cc5128bf9048ec5bb60e8a061cce",
+      "snapshot_status": "superseded draft"
+    },
+    {
+      "path": "data/README.md",
+      "before_sha256": "5a3238a5700647ee3f24a0b691894d7460dcc3191a4f587a09b34a853ded18b2",
+      "after_sha256": "8c6a398070a43acd10cc93ca7b3986d4b2bb4d18ab50b6bd0f1b5dd0885fb2bc",
+      "snapshot_status": "superseded draft"
+    },
+    {
+      "path": "reports/intake_report.md",
+      "before_sha256": "1f161fd3c7d18430523d38ff514c37c44d4b70c1f54c2651ef8e567e265c80ca",
+      "after_sha256": "1d31527b12179a9f5510da730b7ba29378cf4e5ce7d161742b41966ee03cd6cd",
+      "snapshot_status": "superseded draft"
+    },
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "101898c5e2447e4726793e3a5b624d745f1e5d90dbb1b59cb4ea66e789481ef8",
+      "after_sha256": "2b9605243b8fa27ba6e9a1aec3a376b1421bb4a7aeaa7af2db4add676c13d954",
+      "snapshot_status": "superseded draft"
+    },
+    {
+      "path": "notes/decisions.md",
+      "before_sha256": "fa5424333230a2522e4dfa23d06c19bc2acdb4aa0c4f038bde462b2863dde85c",
+      "after_sha256": "209cdc42380e1effedaec5ec251af28b3311f472040deee914de4961a40ba0e2",
+      "snapshot_status": "superseded draft"
+    },
+    {
+      "path": "notes/handoff.md",
+      "before_sha256": "428032789e944a938aeba03b94cab7c91eb404010e59172028d8191a9676d81d",
+      "after_sha256": "2c84d11cc38040a579b06f9ab7794df5d542428e43a3423ecf7c17ecefc96518",
+      "snapshot_status": "superseded draft"
+    }
+  ]
+}

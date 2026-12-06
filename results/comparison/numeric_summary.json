@@ -1,0 +1,22 @@
+{
+  "producer": "src/22_compare_original_v04.py",
+  "recorded_utc": "2026-12-06T14:20:58.176330+00:00",
+  "total_numeric_comparisons": 594,
+  "common_sealed_numeric_comparisons": 235,
+  "audit_derived_or_reconstruction_comparisons": 359,
+  "difference_type_counts": {
+    "exact_match": 586,
+    "numerical_implementation_within_tolerance": 8
+  },
+  "out_of_tolerance_count": 0,
+  "max_abs_difference_by_unit": {
+    "count": 0,
+    "expected_count": 0.0,
+    "pp": 0.0,
+    "probability": 5.551115123125783e-17,
+    "statistic": 0.0
+  },
+  "tolerance_policy": "Counts exact. Float pass if abs(delta)<=max(abs_tolerance,1e-12*max(abs(values))); proportion/p absolute1e-12, pp/statistic1e-10, expected counts1e-8. Full precision compared before display. Nonzero within tolerance is explicitly classified, not hidden.",
+  "scope": "Original v0.4 A/B/C only, no D or new models",
+  "human_verification": "PENDING"
+}

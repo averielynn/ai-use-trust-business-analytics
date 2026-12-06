@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-12-05T00:23:00.142901+00:00",
+  "stage": "A",
+  "status": "COMPLETED_STOPPED_BEFORE_B",
+  "numerical_producers": [
+    "src/workflow/10_prepare_sample.py",
+    "src/workflow/11_verify_sample.py"
+  ],
+  "frozen_file_sha256": {
+    "data/derived/workflow/primary_sample.csv.gz": "19e242f28cf6c02147f1c3784f7b4d2f2703b9f54c687a53e1768259ee3408b1",
+    "data/derived/workflow/missingness_base.csv.gz": "17679ed25c5e63adcd74af51a6486469fb2d34a819db8b2e010d92032c79fd56",
+    "data/derived/workflow/provenance.json": "561aa6cd230885f0d35a4b2378cd866b3929bfb4d18a0a88cf7a925e6a903291",
+    "results/workflow/A_row_flow.csv": "a0cc38dd83cc457a71d45bfd2cbd0c754522025b98c3d0f1441fe22f76539536",
+    "results/workflow/A_availability_checks.json": "13203b9572581d911b41b3460244503b0178a2671696fc7af146de26e1333350",
+    "results/workflow/A_manifest.json": "921510444101e791c1e52f962861b1dcc092004cb4e7f31e377fd687299f4bc9",
+    "results/workflow/A_verification.json": "aaa1426aa335c121b755d22ecf1c589a91dd1876851940f5c3b4287ceef9484e",
+    "src/workflow/10_prepare_sample.py": "1adc2039712092e2b2d6aca2579b23c3287c7e3cf6b59f4c3311b50ea2834312",
+    "src/workflow/11_verify_sample.py": "e467f67ad96be684edbba8a74a6fd22818aa5534515eadd102918fd1e568f876",
+    "notes/workflow/A_approval.json": "51d98c7c2ec655b378436e9b87d9df52fd8c347a93ac17a7307d187e2d6c61ab",
+    "notes/workflow/A_proposal_as_approved.md": "82ef35700795fe3b8998a2425823898b469fc45d72dcd052023f6b38a3bb8f49"
+  },
+  "local_only_files": [
+    "data/derived/workflow/primary_sample.csv.gz",
+    "data/derived/workflow/missingness_base.csv.gz",
+    "data/derived/workflow/provenance.json"
+  ],
+  "outcome_aggregation_performed": false,
+  "confidence_intervals_tests_or_models_computed": false,
+  "human_verification": "PENDING",
+  "Workflow_B": "NOT_AUTHORIZED",
+  "Autonomous_launch": "NOT_AUTHORIZED",
+  "GitHub_upload": "NOT_AUTHORIZED",
+  "Blackboard_submission": "NOT_AUTHORIZED",
+  "historical_handoff": "notes/history/20261205_before_Workflow_A_handoff/handoff_historical_annotated.md"
+}

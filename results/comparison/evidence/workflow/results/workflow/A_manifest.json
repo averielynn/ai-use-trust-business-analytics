@@ -1,0 +1,47 @@
+{
+  "producer": "src/workflow/10_prepare_sample.py",
+  "stage": "A",
+  "started_utc": "2026-12-05T00:16:57.129079+00:00",
+  "prepared_utc": "2026-12-05T00:17:00.159204+00:00",
+  "status": "PREPARED_AWAITING_SEPARATE_INTEGRITY_REVIEW",
+  "step_approval_sha256": "51d98c7c2ec655b378436e9b87d9df52fd8c347a93ac17a7307d187e2d6c61ab",
+  "preparation_code_sha256": "1adc2039712092e2b2d6aca2579b23c3287c7e3cf6b59f4c3311b50ea2834312",
+  "plan_version": "v0.4",
+  "source_commit": "9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7",
+  "approved_plan_and_confirmation_sha256": {
+    "plan.md": "4eb01bcee0e57a98ccb9745249bdc498449190c157183a90a3072aff9a44e17c",
+    "notes/plan_confirmation.md": "ce24dd783f5a4e8980829f13137a7e57c9c0c7ba8d1d425f83d9256838f0a036"
+  },
+  "frozen_spec_sha256": {
+    "spec/analysis_spec.md": "402a71c8574c2e0fde5e54de038883521e11fbfb249f1b05b0a7e9c1a10e1655",
+    "spec/data_dictionary.md": "2d9f463117b231d429b80e10970fc5dfe3b0f388e9926d7a8660e721d2e65bba",
+    "spec/role_mapping.csv": "79a2746bb28746f2bfa23241629e4741ead3ccc5a6f4bca402a90b848cdec5e7",
+    "spec/approval_record.json": "7d9dc9f8ab29a3ae6e1e18a86f79f5522c9eb4f00a7a527040283d5fb2959493"
+  },
+  "role_mapping_sha256": "79a2746bb28746f2bfa23241629e4741ead3ccc5a6f4bca402a90b848cdec5e7",
+  "source_hashes_verified_before_and_after": true,
+  "local_derived_sha256": {
+    "data/derived/workflow/primary_sample.csv.gz": "19e242f28cf6c02147f1c3784f7b4d2f2703b9f54c687a53e1768259ee3408b1",
+    "data/derived/workflow/missingness_base.csv.gz": "17679ed25c5e63adcd74af51a6486469fb2d34a819db8b2e010d92032c79fd56"
+  },
+  "aggregate_outputs_sha256": {
+    "results/workflow/A_row_flow.csv": "a0cc38dd83cc457a71d45bfd2cbd0c754522025b98c3d0f1441fe22f76539536",
+    "results/workflow/A_availability_checks.json": "13203b9572581d911b41b3460244503b0178a2671696fc7af146de26e1333350"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "libraries": "Python standard library only",
+    "stochastic_operations": false
+  },
+  "discretionary_choices": [
+    "Keep source order and original selected strings; parsed numeric coding in separate columns",
+    "Deterministic gzip; no respondent-level data upload",
+    "Tri-state current code-writing flag; missing/conflict is not non-use",
+    "No outcome counts/frequencies/rates in sample-preparation stage",
+    "Task anomalies retained as flags; not used to filter primary sample"
+  ],
+  "warnings": [],
+  "student_verification": "PENDING",
+  "Workflow_B": "NOT_AUTHORIZED",
+  "Autonomous_launch": "NOT_AUTHORIZED"
+}

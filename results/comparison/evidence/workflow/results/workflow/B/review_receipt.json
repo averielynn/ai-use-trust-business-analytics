@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-12-05T00:46:31.000296+00:00",
+  "stage": "B",
+  "status": "COMPLETED_STOPPED_FOR_REPORT_REVIEW",
+  "producer": "src/workflow/13_finalize_B_review.py",
+  "file_sha256": {
+    "results/workflow/B/row_flow.csv": "e4fa89d64b6fc38940a7f494404bbee74c205584fcb27619a6b28ac223e7849e",
+    "results/workflow/B/integrity_checks.json": "f563a7cf9b70a626e44f891d22f44ee200b8c84192ecb4f7066e16d1da99fdd4",
+    "results/workflow/B/experience_distrust.csv": "6a3bbc76c4b5973edb51d121038d76f028777a438267e825c940940f4157ef42",
+    "results/workflow/B/pearson_test.json": "41abe169d22b1f901be63a452aa519efd23859fb5692b4e740bebd845b2c98c4",
+    "results/workflow/B/five_level_distribution.csv": "cc950e63eb81348538f0e1efb26db00922cf9842ecc7400a4ea4e71cb89d6f85",
+    "results/workflow/B/extreme_group_contrast.json": "8baa044b6b20ad2d496d8ff2c3ccf7f9305a5db0bd557edb81fe006738f6861f",
+    "results/workflow/B/figures/five_level_distribution.png": "b8c36479d529f5fceda7aa84d2c8a98e0e1aed217a3aa0778dd22a733d8f7bd0",
+    "results/workflow/B/figures/experience_distrust.png": "41592c27324131361b765e213b96a303ee7a7c8ecfc961c97e1e3321b5bcb559",
+    "src/workflow/12_main_estimates.py": "d18f6f0b793c77c0e6b8c0fc3d98e3ac68834e764419bbcdbd3ef978519f0bd1",
+    "src/workflow/13_finalize_B_review.py": "e6112ef81581f6289eaffcd6e5193a5d07a6bf36feace27f912412c31a83aba8",
+    "notes/workflow/B_approval.json": "071e3501fc3ec10c0f70a5aa26cd9a73a61fad546d9b01b944f47972d6039608",
+    "notes/workflow/B_execution.json": "47b1d33271313272a98d638808d3948706080980392e5e9bdb9580006ff83f82",
+    "reports/workflow_B.md": "f56e87f2f83cc39336d1f2eca7c1a3330dd54bb922005d27a14facf8dfb31b9e",
+    "requirements-workflow.txt": "18271c324ab1a1925266898c76fd2d18b8a0b76129ce879e0bca3bbb77bac4f3"
+  },
+  "checks": "All execution input/output/code hashes match; report read directly from saved aggregate results; figures visually reviewed",
+  "human_verification": "PENDING"
+}

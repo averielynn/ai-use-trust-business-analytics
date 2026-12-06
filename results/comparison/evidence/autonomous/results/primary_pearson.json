@@ -1,0 +1,22 @@
+{
+  "producer": "src/01_analyze.py",
+  "statistic": 5.791024913812064,
+  "p_value": 0.0552706939872406,
+  "degrees_of_freedom": 2,
+  "alpha": 0.05,
+  "expected": [
+    [
+      1577.053783583929,
+      2568.946216416071
+    ],
+    [
+      1783.2195218141485,
+      2904.7804781858517
+    ],
+    [
+      4355.726694601923,
+      7095.273305398077
+    ]
+  ],
+  "test": "Non-directional Pearson 3x2 independence; only significance test"
+}

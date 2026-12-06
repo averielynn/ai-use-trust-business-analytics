@@ -1,0 +1,86 @@
+{
+  "producer": "src/01_audit_sources.py",
+  "scope": "intake and eligibility only; no main analysis",
+  "public_rows": 49191,
+  "columns": 172,
+  "unique_ResponseId": 49191,
+  "YearsCodePro_present": false,
+  "checks": {
+    "rows_with_extra_csv_cells": 0,
+    "rows_with_missing_csv_cells": 0,
+    "missing_response_id": 0,
+    "duplicate_response_id": 0,
+    "DevType_contains_semicolon": 0,
+    "AISelect_unexpected_nonmissing": 0,
+    "AIAcc_unexpected_nonmissing": 0,
+    "under_18_age_label": 0,
+    "current_ai_with_both_task_fields_missing": 4361
+  },
+  "provisional_counts": {
+    "all_public_rows": 49191,
+    "professional_identity": 37467,
+    "professional_current_ai": 21034,
+    "valid_accuracy_response": 20775,
+    "valid_work_experience": 20285,
+    "role_observed_after_primary_eligibility": 20285
+  },
+  "current_professional_writing_code_availability": {
+    "current_writing_code": 11368,
+    "no_current_writing_code_record": 9666
+  },
+  "source_hash_checks": [
+    {
+      "path": "data/raw/results.csv",
+      "sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/schema.csv",
+      "sha256": "1d24951e04eab46c6f9fecef6ce8e6b32a0a14a3f0eecdcf62f70833a74b3ff8",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/survey.pdf",
+      "sha256": "358aa9acd9c7f5900849ddf1c90899df0367d626afd933d686caa1edfeeaf07f",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/question_bank_source.zip",
+      "sha256": "a6914ba1b0a3d3fe4acc3f77e0ae00c1f5bf6a64909123c02085b27f887a43cd",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/official_repository_README.md",
+      "sha256": "70cc504bf54ec127aa08e074922efd5a360a0b1f3da6299893b939673b298a4c",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/official_code_LICENSE.md",
+      "sha256": "95ddb1e63c06a1e972214ebd8c5843e2e69b6283edf8f1335b99da16cea7752f",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/methodology.html",
+      "sha256": "a9f5821cd19ff04b60c2ff5937dff1256073fc4577c8f703770c2bd07504c1af",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/data_ODbL_1.0.html",
+      "sha256": "b8d8aebb21bf405f93f6e21bbf0d8f0a749844f9812ec58692f189add6402b47",
+      "matches_manifest": true
+    },
+    {
+      "path": "data/raw/contents_DbCL_1.0.html",
+      "sha256": "e9ab34adb10924a5f0c193cae878e55efead24926202f5c9d47bbf659bd242e9",
+      "matches_manifest": true
+    }
+  ],
+  "work_experience_range_among_current_professionals": [
+    1,
+    100
+  ],
+  "privacy": "No raw respondent records, identifiers or free-text answers printed/exported; aggregate diagnostics only",
+  "methodology_published_response_count": 49009,
+  "raw_minus_methodology_rows": 182,
+  "methodology_count_note": "Published website denominator differs; do not infer an undocumented exclusion rule"
+}

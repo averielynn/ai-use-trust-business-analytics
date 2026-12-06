@@ -1,0 +1,78 @@
+{
+  "producer": "src/01_analyze.py",
+  "estimates": [
+    {
+      "role": "Full-stack developer",
+      "distrust_n": 2794,
+      "valid_n": 7340,
+      "proportion": 0.3806539509536785,
+      "wilson_95_low": 0.3696112103849922,
+      "wilson_95_high": 0.39182154795762275
+    },
+    {
+      "role": "Back-end developer",
+      "distrust_n": 1542,
+      "valid_n": 3795,
+      "proportion": 0.40632411067193674,
+      "wilson_95_low": 0.3908002592525846,
+      "wilson_95_high": 0.422037415678782
+    },
+    {
+      "role": "Front-end developer",
+      "distrust_n": 367,
+      "valid_n": 1152,
+      "proportion": 0.3185763888888889,
+      "wilson_95_low": 0.2923120713438461,
+      "wilson_95_high": 0.34604663537144537
+    },
+    {
+      "role": "Architect",
+      "distrust_n": 545,
+      "valid_n": 1470,
+      "proportion": 0.3707482993197279,
+      "wilson_95_low": 0.3464239383575973,
+      "wilson_95_high": 0.3957464302897469
+    },
+    {
+      "role": "AI/ML engineer",
+      "distrust_n": 97,
+      "valid_n": 362,
+      "proportion": 0.26795580110497236,
+      "wilson_95_low": 0.2249430794983645,
+      "wilson_95_high": 0.31584160755827645
+    },
+    {
+      "role": "Data engineer",
+      "distrust_n": 144,
+      "valid_n": 423,
+      "proportion": 0.3404255319148936,
+      "wilson_95_low": 0.2968858188417795,
+      "wilson_95_high": 0.38683749994504363
+    },
+    {
+      "role": "Engineering manager",
+      "distrust_n": 175,
+      "valid_n": 501,
+      "proportion": 0.34930139720558884,
+      "wilson_95_low": 0.30884499658703213,
+      "wilson_95_high": 0.3920512008989373
+    },
+    {
+      "role": "Other reported roles",
+      "distrust_n": 2052,
+      "valid_n": 5242,
+      "proportion": 0.3914536436474628,
+      "wilson_95_low": 0.37832518182865615,
+      "wilson_95_high": 0.40474107952651817
+    },
+    {
+      "role": "Missing role",
+      "distrust_n": 0,
+      "valid_n": 0,
+      "proportion": null,
+      "wilson_95_low": null,
+      "wilson_95_high": null
+    }
+  ],
+  "tests": "None; fixed mapping order, not a ranking"
+}

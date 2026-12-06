@@ -1,0 +1,2 @@
+operation,rows_before,rows_after,excluded,reason
+"Read frozen primary sample; no filters, merges or drops",20285,20285,0,All approved A primary rows used

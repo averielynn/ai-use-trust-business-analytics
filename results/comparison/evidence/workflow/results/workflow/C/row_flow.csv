@@ -1,0 +1,15 @@
+analysis,rows_before,rows_after,excluded,reason
+roles,20285,20285,0,Map each single-select role exactly once; no exclusions
+daily_weekly,20285,17094,3191,Keep daily/weekly actual users; exclude monthly/infrequent
+daily_weekly / <5 (recorded 1-4),4146,3619,527,Keep daily/weekly actual users; exclude monthly/infrequent
+daily_weekly / 5 to <10,4688,3926,762,Keep daily/weekly actual users; exclude monthly/infrequent
+daily_weekly / 10+,11451,9549,1902,Keep daily/weekly actual users; exclude monthly/infrequent
+current_writing_code,20285,11124,9161,Keep exact Writing code token in a current task column; exclude recorded noncurrent and unknown separately
+current_writing_code / <5 (recorded 1-4),4146,2249,1897,Keep exact Writing code token in a current task column; exclude recorded noncurrent and unknown separately
+current_writing_code / 5 to <10,4688,2562,2126,Keep exact Writing code token in a current task column; exclude recorded noncurrent and unknown separately
+current_writing_code / 10+,11451,6313,5138,Keep exact Writing code token in a current task column; exclude recorded noncurrent and unknown separately
+WorkExp_le_60,20285,20281,4,Exclude WorkExp >60 in sensitivity only
+WorkExp_le_60 / <5 (recorded 1-4),4146,4146,0,Exclude WorkExp >60 in sensitivity only
+WorkExp_le_60 / 5 to <10,4688,4688,0,Exclude WorkExp >60 in sensitivity only
+WorkExp_le_60 / 10+,11451,11447,4,Exclude WorkExp >60 in sensitivity only
+missing_AIAcc_bounds_base,20512,20512,0,Read frozen current-professional valid-WorkExp base; retain missing AIAcc

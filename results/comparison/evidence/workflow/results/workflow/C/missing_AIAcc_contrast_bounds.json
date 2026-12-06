@@ -1,0 +1,7 @@
+{
+  "contrast": "10+ minus <5",
+  "lower_bound_pp": 0.4556541317657925,
+  "upper_bound_pp": 3.152472942787876,
+  "formula": "[L_high-U_low, U_high-L_low] * 100",
+  "interpretation": "Worst-case missing-AIAcc identification bounds, not a confidence interval; does not resolve missing WorkExp"
+}
