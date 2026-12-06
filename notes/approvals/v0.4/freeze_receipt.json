@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-12-04T23:31:29.884575+00:00",
+  "approved_plan_version": "v0.4",
+  "approval_record_sha256": "2962a002a0edbde150d9f8144c7a4c35a937d3b02392855a0f30b4c856323a29",
+  "freeze_manifest_path": "autonomous_spec/v0.4/freeze_manifest.json",
+  "freeze_manifest_sha256": "16b150435177e7f4baa847070bd11c2096c9b5b3c3432f2dcd50c69a0ac6bf47",
+  "frozen_files_verified": true,
+  "no_observed_results_or_expected_sample_counts_in_spec": true,
+  "role_mapping_pairs_match_approved": true,
+  "whole_Autonomous_input_package_assembled": false,
+  "Autonomous_started": false,
+  "Workflow_A_execution": "AWAITING USER APPROVAL",
+  "human_verification": "PENDING"
+}

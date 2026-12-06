@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-05T00:43:44.526493+00:00",
+  "stage": "B",
+  "authorization": "EXECUTE_B_ONLY",
+  "actual_user_instruction": "Workflow A 已通过报告窗口的源数据重构核验。我批准执行 Workflow B，严格遵循已批准的 plan.md v0.4：1. 核验冻结数据、规范和代码哈希。2. 输出总体及各经验组的五级信任分布，明确每个分母。3. 计算各经验组明确不信任的分子、分母、比例和 95% Wilson 置信区间。4. 检查预期频数，满足计划条件后进行一次 3×2 Pearson 卡方检验。5. 计算“10+ 年减不足 5 年”的百分点差异及 95% Newcombe 区间。6. 保存机器可读结果、图表、编号代码、实际审批及执行记录，更新交接文件。本次不授权角色分析、敏感性分析、回归、自主会话启动、GitHub 上传或 Blackboard 提交。完整报告结果，包括无显著差异或相反方向，不作因果解释。完成后停止，交由报告窗口审查。",
+  "human_verification": "PENDING",
+  "excluded": [
+    "roles",
+    "sensitivities",
+    "regression",
+    "Autonomous",
+    "GitHub",
+    "Blackboard"
+  ],
+  "timestamp_note": "Recording time, not claimed exact user message time."
+}

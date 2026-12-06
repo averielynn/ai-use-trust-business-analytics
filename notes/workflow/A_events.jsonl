@@ -1,0 +1,5 @@
+{"recorded_utc": "2026-12-05T00:14:34.618229+00:00", "event": "actual_user_A_approval_recorded", "execution": "NOT_STARTED", "approval_record": "notes/workflow/A_approval.json"}
+{"recorded_utc": "2026-12-05T00:16:57.129949+00:00", "event": "A_execution_started", "producer": "src/workflow/10_prepare_sample.py", "scope": "sample/coding preparation only"}
+{"recorded_utc": "2026-12-05T00:16:57.257464+00:00", "event": "approved_sources_specs_mapping_verified"}
+{"recorded_utc": "2026-12-05T00:17:00.164341+00:00", "event": "A_local_sample_preparation_completed", "primary_n": 20285, "missingness_base_n": 20512, "warnings": [], "next_gate": "separate integrity review then stop before B"}
+{"recorded_utc": "2026-12-05T00:18:56.204192+00:00", "event": "A_source_aligned_integrity_review_passed_and_stopped_before_B", "verification_file_sha256": "aaa1426aa335c121b755d22ecf1c589a91dd1876851940f5c3b4287ceef9484e"}

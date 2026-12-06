@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-12-06T14:00:27.419885+00:00",
+  "status": "PASSED",
+  "producer": "src/20_validate_autonomous_package.py",
+  "code_sha256": "2dbb3029d6058dc787f0a73bb7c8165c6ef5e75d1461673fa011433ff4b05783",
+  "target_directory": "/private/tmp/so2025-autonomous-v04-20261206-run01",
+  "input_manifest_sha256": "14a0d2d84852fcf181b0c392cf4d22d2ce9e6f591cc3ceacc1c33ff7c080e1bb",
+  "contractual_whitelist_verified": true,
+  "exact_inventory_and_all_hashes_verified": true,
+  "frozen_spec_and_original_source_verified": true,
+  "read_only_inputs_no_symlinks_hidden_caches_or_extra_directories": true,
+  "no_analysis_execution_or_data_upload": true,
+  "Autonomous_started": false,
+  "scope": "Original v0.4 only; no supplementary regression",
+  "model_identifier": "Codex",
+  "backend_model_version": "Unavailable; not invented",
+  "human_verification": "PENDING",
+  "note": "Operator-side inspection only, not an independent analysis run or proof of OS isolation."
+}

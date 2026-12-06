@@ -1,0 +1,28 @@
+{
+  "step": "A",
+  "status": "COMPLETED_STOPPED_BEFORE_B",
+  "producer": "src/workflow/10_prepare_sample.py",
+  "started_utc": "2026-12-05T00:16:57.129079+00:00",
+  "prepared_utc": "2026-12-05T00:17:00.164417+00:00",
+  "approval_record": "notes/workflow/A_approval.json",
+  "actual_command": "python3 src/workflow/10_prepare_sample.py",
+  "scope": "approved sample/coding preparation only",
+  "outputs": [
+    "data/derived/workflow/primary_sample.csv.gz",
+    "data/derived/workflow/missingness_base.csv.gz",
+    "data/derived/workflow/provenance.json",
+    "results/workflow/A_row_flow.csv",
+    "results/workflow/A_availability_checks.json",
+    "results/workflow/A_manifest.json"
+  ],
+  "warnings": [],
+  "human_verification": "PENDING",
+  "Workflow_B": "NOT_AUTHORIZED",
+  "Autonomous_launch": "NOT_AUTHORIZED",
+  "GitHub_upload": "NOT_AUTHORIZED",
+  "Blackboard_submission": "NOT_AUTHORIZED",
+  "verified_utc": "2026-12-05T00:18:56.204192+00:00",
+  "verification_producer": "src/workflow/11_verify_sample.py",
+  "verification_file": "results/workflow/A_verification.json",
+  "verification_file_sha256": "aaa1426aa335c121b755d22ecf1c589a91dd1876851940f5c3b4287ceef9484e"
+}

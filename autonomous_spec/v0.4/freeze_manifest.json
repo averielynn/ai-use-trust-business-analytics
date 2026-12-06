@@ -1,0 +1,28 @@
+{
+  "plan_version": "v0.4",
+  "freeze_recorded_utc": "2026-12-04T23:25:58.793950+00:00",
+  "purpose": "Results-free normative spec and mapping frozen after actual plan approval and before Workflow outcome generation; not a full Autonomous input package",
+  "files": {
+    "spec/analysis_spec.md": "402a71c8574c2e0fde5e54de038883521e11fbfb249f1b05b0a7e9c1a10e1655",
+    "spec/data_dictionary.md": "2d9f463117b231d429b80e10970fc5dfe3b0f388e9926d7a8660e721d2e65bba",
+    "spec/role_mapping.csv": "79a2746bb28746f2bfa23241629e4741ead3ccc5a6f4bca402a90b848cdec5e7",
+    "spec/approval_record.json": "7d9dc9f8ab29a3ae6e1e18a86f79f5522c9eb4f00a7a527040283d5fb2959493"
+  },
+  "incoming_allowlist_contract": "notes/autonomous_input_allowlist.md",
+  "results_expected_counts_or_analytic_implementation_included": false,
+  "source_data_same_pinned_manifest_required": true,
+  "Workflow_A_executed": false,
+  "Autonomous_package_assembled": false,
+  "Autonomous_launched": false,
+  "approved_source_identity": {
+    "data_commit": "9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7",
+    "question_bank_commit": "a66df96d66027d54576fa92f893f67036a29dcfd",
+    "source_manifest_sha256": "02d1d5211672983dfbed702661e54c4e84d3054f6f8fe8b213d923d11da6b2a5",
+    "source_files": {
+      "data/raw/results.csv": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+      "data/raw/schema.csv": "1d24951e04eab46c6f9fecef6ce8e6b32a0a14a3f0eecdcf62f70833a74b3ff8",
+      "data/raw/survey.pdf": "358aa9acd9c7f5900849ddf1c90899df0367d626afd933d686caa1edfeeaf07f",
+      "data/raw/question_bank_source.zip": "a6914ba1b0a3d3fe4acc3f77e0ae00c1f5bf6a64909123c02085b27f887a43cd"
+    }
+  }
+}

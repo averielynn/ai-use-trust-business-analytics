@@ -1,0 +1,117 @@
+{
+  "compiled_utc": "2026-12-04T21:19:50.217797+00:00",
+  "record_type": "Contemporaneous session record compiled from actual tool outcomes; event timestamps omitted where not separately recorded",
+  "model": "Codex",
+  "exact_backend_model_version": "not exposed; not invented",
+  "events": [
+    {
+      "event": "Read parent AGENTS.md, historical plan/data dictionary/error log/handoff and inspected project root",
+      "status": "completed; no legacy data/plan modified"
+    },
+    {
+      "event": "Created isolated individual-ai-project workspace; retrieved pinned official sources with src/00_acquire.py",
+      "status": "completed",
+      "evidence": "data/source_manifest.json"
+    },
+    {
+      "event": "First src/01_audit_sources.py failed CSV field-size limit",
+      "status": "observed genuine failure",
+      "evidence": "notes/evidence/E001_parser_failure.txt"
+    },
+    {
+      "event": "Added explicit CSV field-size limit, then completed intake; later added CSV shape/under-18 diagnostics and reran intake",
+      "status": "completed; raw unchanged",
+      "evidence": "results/intake/audit_summary.json"
+    },
+    {
+      "event": "Extracted/rendered relevant source PDF pages using src/02_inspect_questionnaire.py; agent visually read two contact sheets",
+      "status": "completed AI source review, not human verification"
+    },
+    {
+      "event": "Verified three official LFS objects and all saved source hashes with src/03_verify_intake.py",
+      "status": "passed automated intake verification",
+      "evidence": "results/intake/integrity_verification.json"
+    },
+    {
+      "event": "Wrote unapproved draft v0.1 and intake documentation",
+      "status": "superseded by user-authorized terminology correction before any main analysis"
+    },
+    {
+      "event": "User required precise title, Professional work experience (years) label, no YearsCodePro proxy, candidate three-band proposal and impact documentation",
+      "status": "explicit authorization for terminology correction only"
+    },
+    {
+      "event": "Preserved seven superseded document snapshots; ran src/04_apply_scope_revision.py",
+      "status": "completed; numerical code unchanged, no recalculation",
+      "evidence": "results/intake/scope_revision_audit.json"
+    },
+    {
+      "event": "Updated error log, terminology guide, source/producer indexes and handoff; checked active labels and snapshot hashes",
+      "status": "completed"
+    },
+    {
+      "event": "Primary analysis, candidate band availability review, sample/method approval, Workflow and Autonomous runs, student checks, reflection, publication and submission",
+      "status": "PENDING"
+    },
+    {
+      "event": "User authorized availability-only band audit and final-plan/repository preparation; executed src/06_check_band_availability.py and prepared draft v0.3 plus proposal documents",
+      "status": "completed; no trust outcomes/tests, human checks or repository synchronization",
+      "evidence": "results/intake/band_availability/availability_summary.json",
+      "recorded_utc": "2026-12-04T21:30:01.430031+00:00"
+    },
+    {
+      "event": "User requested three clarification-only edits after report-chat review; snapshotted v0.3 documents, wrote draft v0.4/allowlist/isolated rule template, synchronized local-only policy and active ignore rules, and verified unchanged core specification",
+      "status": "completed; formal plan approval PENDING; no primary analysis, statistical recalculation, Autonomous package or GitHub synchronization",
+      "recorded_utc": "2026-12-04T23:14:10.017670+00:00",
+      "evidence": "notes/clarification_review_20261205.json"
+    },
+    {
+      "event": "Actual user approval of v0.4 recorded; exact approved docs preserved; approved results-free Autonomous spec and identical role mapping frozen before Excel preparation; guide/blank workbook and Workflow A proposal prepared",
+      "status": "completed preparation only; human verification PENDING, Workflow A awaiting separate approval, no outcomes/Autonomous launch/publication",
+      "recorded_utc": "2026-12-04T23:33:51.147980+00:00",
+      "evidence": "notes/approvals/v0.4/preparation_checks.json"
+    },
+    {
+      "event": "Actual separate A approval recorded; executed 10_prepare_sample.py and 11_verify_sample.py; froze local samples and aggregate row-flow/integrity evidence; old handoff states archived as historical",
+      "status": "A_COMPLETED_STOPPED_BEFORE_B; no outcome aggregation/interval/test/model; human verification PENDING; no Autonomous/upload/submission",
+      "recorded_utc": "2026-12-05T00:23:00.139123+00:00",
+      "evidence": "notes/workflow/A_execution.json"
+    },
+    {
+      "recorded_utc": "2026-12-05T00:47:20.771770+00:00",
+      "event": "Actual B approval recorded; executed producers 12 and 13; sealed aggregate results and review report",
+      "status": "B_COMPLETED_STOPPED_FOR_REPORT_REVIEW; later analyses/Autonomous/publication unauthorized; human PENDING",
+      "evidence": "notes/workflow/B_execution.json"
+    },
+    {
+      "recorded_utc": "2026-12-06T13:01:19.652232+00:00",
+      "event": "Actual C approval recorded; producers14/15 executed; all approved roles/sensitivities and independent same-context source reconstruction complete; neutral Autonomous drafts prepared only",
+      "status": "C_COMPLETED_STOPPED_FOR_REPORT_REVIEW; human PENDING; Autonomous not assembled/launched; no upload/submission",
+      "evidence": "notes/workflow/C_execution.json"
+    },
+    {
+      "recorded_utc": "2026-12-06T13:18:48.274317+00:00",
+      "event": "Actual user optional-adjustment approval; pre-fit addendum; single model producer16, scalar no-refit source verification17 and report/support producer18 complete; real authoring failure/postfit warnings preserved",
+      "status": "D_COMPLETED_STOPPED_FOR_REPORT_REVIEW; original Autonomous unchanged; human PENDING",
+      "evidence": "notes/workflow/D_execution.json"
+    },
+    {
+      "recorded_utc": "2026-12-06T14:01:26.933110+00:00",
+      "event": "Actual local-assembly authorization recorded; original frozen v0.4 package assembled/whitelist-hash validated outside B by operators19/20; neutral launch text delivered",
+      "status": "ASSEMBLED_NOT_LAUNCHED; no data upload; human PENDING",
+      "evidence": "notes/autonomous_preparation/assembly_receipt_run01.json"
+    },
+    {
+      "recorded_utc": "2026-12-06T14:25:30.594756+00:00",
+      "event": "Actual read-only comparison approval; producers21/22/23 complete; pre-run external input baseline and seals verified, direct/derived differences preserved, real spec/output/provenance gaps documented",
+      "status": "COMPARISON_COMPLETED_STOPPED; originals unchanged; D excluded; human PENDING; no upload/submission",
+      "evidence": "results/comparison/integrity_checks.json"
+    },
+    {
+      "recorded_utc": "2026-12-06T14:35:20.578747+00:00",
+      "event": "User-authorized post-audit supplements/draft error analysis/final-file planning complete; producer24 aggregate-only tables, producers25/26 inventory/docs; no rerun/model/raw-row read",
+      "status": "POST_AUDIT_PREPARATION_COMPLETE_STOPPED; human PENDING, personal reflection not supplied, no staging/upload/submission",
+      "evidence": "results/post_audit_supplement/20261206_v1/provenance.json"
+    }
+  ]
+}

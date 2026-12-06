@@ -1,0 +1,21 @@
+{
+  "event": "actual_user_approval_Workflow_A",
+  "recorded_utc": "2026-12-05T00:14:34.618229+00:00",
+  "recorded_Europe_Rome": "2026-12-05T01:14:34.618229+01:00",
+  "timestamp_semantics": "Recording time; exact message send timestamp not exposed",
+  "approval_source": "Actual latest user message, not report-chat review",
+  "verbatim_approval_original_language": "我批准按照 notes/workflow_A_proposal.md 执行 Workflow A：\n核验来源与冻结版本，建立并冻结分析样本和编码，保存行数日志、完整性检查及本地数据。",
+  "verbatim_scope_limit_original_language": "不改变已批准计划，不计算不信任比例、组间差异、置信区间或检验结果。\n完成后汇报检查结果和任何异常，等待 Workflow B 批准。",
+  "proposal_path": "notes/workflow_A_proposal.md",
+  "proposal_snapshot": "notes/workflow/A_proposal_as_approved.md",
+  "proposal_sha256": "82ef35700795fe3b8998a2425823898b469fc45d72dcd052023f6b38a3bb8f49",
+  "approved_plan_version": "v0.4",
+  "plan_approval_record_sha256": "2962a002a0edbde150d9f8144c7a4c35a937d3b02392855a0f30b4c856323a29",
+  "freeze_receipt_sha256": "cc65345ec9270ecf97d69ff2b6b0bc988185e2b78237753cc9ecc4da22925bea",
+  "authorization": "EXECUTE_A_ONLY",
+  "Workflow_B": "NOT_AUTHORIZED",
+  "human_verification": "PENDING - performed by student only",
+  "Autonomous_launch": "NOT_AUTHORIZED",
+  "GitHub_upload": "NOT_AUTHORIZED",
+  "Blackboard_submission": "NOT_AUTHORIZED"
+}

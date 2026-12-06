@@ -1,0 +1,42 @@
+{
+  "event": "formal_user_approval_plan_v0.4",
+  "recorded_at_utc": "2026-12-04T23:25:58.793950+00:00",
+  "recorded_at_Europe_Rome": "2026-12-05T00:25:58.793950+01:00",
+  "time_semantics": "Time this approval was recorded; exact user message send timestamp is not exposed.",
+  "source": "Actual latest user message in this chat, not report-chat review or reconstructed approval",
+  "verbatim_approval_original_language": "我正式批准 plan.md v0.4 和对应的 plan_confirmation.md。",
+  "verbatim_limit_original_language": "本次批准不代表人工核查已完成，也不授权直接执行所有 Workflow 步骤、上传 GitHub 或提交 Blackboard。",
+  "english_summary": "User formally approves plan v0.4 and the corresponding confirmation, freezes scope, authorizes results-free spec/mapping freeze, three Excel check instructions/empty template and a Workflow A proposal only.",
+  "approved_documents_original_bytes": {
+    "plan.md": {
+      "snapshot": "notes/approvals/v0.4/plan_as_approved.md",
+      "sha256": "1cf4003f5b4499a02417c0013691b773cfa84845b2afd9a7b7df7dd161573a0f"
+    },
+    "notes/plan_confirmation.md": {
+      "snapshot": "notes/approvals/v0.4/plan_confirmation_as_approved.md",
+      "sha256": "425ad99aefd9f82a02bcf4884e5a2455c2c0e93ca5a580e9aaea2f8cf5781280"
+    },
+    "config/role_mapping.proposed.csv": {
+      "snapshot": "notes/approvals/v0.4/role_mapping_as_approved.csv",
+      "sha256": "f3eb6193b6081302ba798d8c22075a7bff6d81d0f7b97573a9c8415e34736e78"
+    }
+  },
+  "active_status_updated_documents": {
+    "plan.md": "4eb01bcee0e57a98ccb9745249bdc498449190c157183a90a3072aff9a44e17c",
+    "notes/plan_confirmation.md": "ce24dd783f5a4e8980829f13137a7e57c9c0c7ba8d1d425f83d9256838f0a036"
+  },
+  "role_mapping": {
+    "path": "config/role_mapping.csv",
+    "sha256": "79a2746bb28746f2bfa23241629e4741ead3ccc5a6f4bca402a90b848cdec5e7",
+    "same_exact_label_to_group_pairs_as_approved": true,
+    "note": "Proposal status column removed; no mapping pair changed."
+  },
+  "human_verification": "PENDING",
+  "Workflow_A_execution": "NOT_AUTHORIZED",
+  "later_Workflow_execution": "NOT_AUTHORIZED",
+  "Autonomous_launch": "NOT_AUTHORIZED",
+  "GitHub_synchronization": "NOT_AUTHORIZED",
+  "Blackboard_submission": "NOT_AUTHORIZED",
+  "model_identifier": "Codex",
+  "exact_backend_model_version": "not exposed; not invented"
+}

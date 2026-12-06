@@ -1,0 +1,18 @@
+{
+  "plan_version": "v0.4",
+  "formal_user_approval_recorded": true,
+  "approval_recorded_at_utc": "2026-12-04T23:25:58.793950+00:00",
+  "timestamp_semantics": "Recording time, not an asserted exact user-message send time",
+  "approval_source": "Explicit user approval; not merely report review",
+  "approved_original_plan_sha256": "1cf4003f5b4499a02417c0013691b773cfa84845b2afd9a7b7df7dd161573a0f",
+  "approved_original_confirmation_sha256": "425ad99aefd9f82a02bcf4884e5a2455c2c0e93ca5a580e9aaea2f8cf5781280",
+  "frozen_spec_sha256": {
+    "analysis_spec.md": "402a71c8574c2e0fde5e54de038883521e11fbfb249f1b05b0a7e9c1a10e1655",
+    "data_dictionary.md": "2d9f463117b231d429b80e10970fc5dfe3b0f388e9926d7a8660e721d2e65bba",
+    "role_mapping.csv": "79a2746bb28746f2bfa23241629e4741ead3ccc5a6f4bca402a90b848cdec5e7"
+  },
+  "independent_implementation_required": true,
+  "separate_Autonomous_launch_authorization_required": true,
+  "launch_authorized_now": false,
+  "publication_authorized": false
+}

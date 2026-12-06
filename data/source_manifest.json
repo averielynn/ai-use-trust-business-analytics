@@ -1,0 +1,123 @@
+{
+  "official_repository": "https://github.com/StackExchange/Survey",
+  "data_commit": "9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7",
+  "question_bank_commit": "a66df96d66027d54576fa92f893f67036a29dcfd",
+  "question_bank_requested_branch": "releases/v2025-questions",
+  "question_bank_resolved_branch": "releases/2025-questions",
+  "data_license": "ODbL-1.0",
+  "cell_contents_license": "DbCL-1.0",
+  "code_license_distinct_from_data": "Apache-2.0",
+  "files": [
+    {
+      "path": "data/raw/results.csv",
+      "requested_url": "https://media.githubusercontent.com/media/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/results.csv",
+      "resolved_url": "https://media.githubusercontent.com/media/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/results.csv",
+      "bytes": 140893245,
+      "sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+      "retrieved_utc": "2026-12-04T21:04:40.207839+00:00",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "data/raw/schema.csv",
+      "requested_url": "https://media.githubusercontent.com/media/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/schema.csv",
+      "resolved_url": "https://media.githubusercontent.com/media/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/schema.csv",
+      "bytes": 30403,
+      "sha256": "1d24951e04eab46c6f9fecef6ce8e6b32a0a14a3f0eecdcf62f70833a74b3ff8",
+      "retrieved_utc": "2026-12-04T21:04:19.465656+00:00",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "data/raw/survey.pdf",
+      "requested_url": "https://media.githubusercontent.com/media/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/survey.pdf",
+      "resolved_url": "https://media.githubusercontent.com/media/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/survey.pdf",
+      "bytes": 1069269,
+      "sha256": "358aa9acd9c7f5900849ddf1c90899df0367d626afd933d686caa1edfeeaf07f",
+      "retrieved_utc": "2026-12-04T21:04:20.715763+00:00",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "path": "data/raw/question_bank_source.zip",
+      "requested_url": "https://codeload.github.com/StackExchange/Survey/zip/a66df96d66027d54576fa92f893f67036a29dcfd",
+      "resolved_url": "https://codeload.github.com/StackExchange/Survey/zip/a66df96d66027d54576fa92f893f67036a29dcfd",
+      "bytes": 975688,
+      "sha256": "a6914ba1b0a3d3fe4acc3f77e0ae00c1f5bf6a64909123c02085b27f887a43cd",
+      "retrieved_utc": "2026-12-04T21:04:20.265579+00:00",
+      "content_type": "application/zip"
+    },
+    {
+      "path": "data/raw/official_repository_README.md",
+      "requested_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/README.md",
+      "resolved_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/README.md",
+      "bytes": 9557,
+      "sha256": "70cc504bf54ec127aa08e074922efd5a360a0b1f3da6299893b939673b298a4c",
+      "retrieved_utc": "2026-12-04T21:04:20.554513+00:00",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "data/raw/official_code_LICENSE.md",
+      "requested_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/LICENSE.md",
+      "resolved_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/LICENSE.md",
+      "bytes": 10794,
+      "sha256": "95ddb1e63c06a1e972214ebd8c5843e2e69b6283edf8f1335b99da16cea7752f",
+      "retrieved_utc": "2026-12-04T21:04:21.204597+00:00",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "data/raw/methodology.html",
+      "requested_url": "https://survey.stackoverflow.co/2025/methodology",
+      "resolved_url": "https://survey.stackoverflow.co/2025/methodology",
+      "bytes": 361866,
+      "sha256": "a9f5821cd19ff04b60c2ff5937dff1256073fc4577c8f703770c2bd07504c1af",
+      "retrieved_utc": "2026-12-04T21:04:22.135126+00:00",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "data/raw/data_ODbL_1.0.html",
+      "requested_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "resolved_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "bytes": 51176,
+      "sha256": "b8d8aebb21bf405f93f6e21bbf0d8f0a749844f9812ec58692f189add6402b47",
+      "retrieved_utc": "2026-12-04T21:04:21.396721+00:00",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "data/raw/contents_DbCL_1.0.html",
+      "requested_url": "https://opendatacommons.org/licenses/dbcl/1-0/",
+      "resolved_url": "https://opendatacommons.org/licenses/dbcl/1-0/",
+      "bytes": 27881,
+      "sha256": "e9ab34adb10924a5f0c193cae878e55efead24926202f5c9d47bbf659bd242e9",
+      "retrieved_utc": "2026-12-04T21:04:22.233796+00:00",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "data/raw/results.csv.lfs-pointer.txt",
+      "requested_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/results.csv",
+      "resolved_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/results.csv",
+      "bytes": 134,
+      "sha256": "4f6a740940ae67df9a5526c45dfb4ca1df125e89e3f4789d176fd025653012ef",
+      "retrieved_utc": "2026-12-04T21:15:01.659347+00:00",
+      "purpose": "Official pinned LFS object hash and size evidence",
+      "producer": "src/03_verify_intake.py"
+    },
+    {
+      "path": "data/raw/schema.csv.lfs-pointer.txt",
+      "requested_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/schema.csv",
+      "resolved_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/schema.csv",
+      "bytes": 130,
+      "sha256": "bbab6d7396c8a40c0fcfe91275dcb2e53caa1df4a08e88e05fdb7b90d165805a",
+      "retrieved_utc": "2026-12-04T21:15:02.213378+00:00",
+      "purpose": "Official pinned LFS object hash and size evidence",
+      "producer": "src/03_verify_intake.py"
+    },
+    {
+      "path": "data/raw/survey.pdf.lfs-pointer.txt",
+      "requested_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/survey.pdf",
+      "resolved_url": "https://raw.githubusercontent.com/StackExchange/Survey/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2025/survey.pdf",
+      "bytes": 132,
+      "sha256": "6cde2be19fdb5c0d907e17a2658d0a5b869cacdbf10c3b50235b3eeede93b95e",
+      "retrieved_utc": "2026-12-04T21:15:02.607944+00:00",
+      "purpose": "Official pinned LFS object hash and size evidence",
+      "producer": "src/03_verify_intake.py"
+    }
+  ]
+}

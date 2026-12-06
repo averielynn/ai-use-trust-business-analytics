@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-12-04T23:32:49.752177+00:00",
+  "check_type": "approval/spec/empty-template preparation, not survey analysis or human verification",
+  "actual_approval_record_present": true,
+  "exact_approved_snapshots_hash_verified": true,
+  "active_status_updated_plan_hash_verified": true,
+  "frozen_spec_hashes_verified": true,
+  "same_role_mapping_pairs": true,
+  "no_known_intake_numbers_in_results_free_spec": true,
+  "core_use_trust_labels_and_missingness_formula_present": true,
+  "Workflow_code_not_created": true,
+  "analysis_outputs_absent": true,
+  "human_verification": "PENDING",
+  "Workflow_A": "AWAITING USER APPROVAL",
+  "template": "outputs/verification-preparation/intake_verification_blank.xlsx",
+  "template_visual_review": "Agent viewed the rendered single sheet after creation; labels readable, all student result/evidence/date/verdict fields blank. This is template QA, not student verification."
+}

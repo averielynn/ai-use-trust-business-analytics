@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-06T13:59:56.044263+00:00",
+  "authorization": "ASSEMBLE_LOCAL_ORIGINAL_V04_INPUTS_ONLY",
+  "actual_user_instruction_english_translation": "User approves assembling the local Autonomous input package under the frozen v0.4 specification; verify allowlist, hashes and results-free spec; prepare isolated directory and launch instructions. Original scope only, no supplementary regression D. Exclude Workflow code/results/error corrections/reports/handoffs/expected counts/current conversation. Report exact directory and copyable launch text. No data uploads.",
+  "translation_note": "Faithful translation, not a quotation; timestamp is recording time.",
+  "launch_authorized": false,
+  "upload_authorized": false
+}

@@ -1,0 +1,23 @@
+{
+  "repair": "exact original bytes recovered by reversing documented terminology-only edit and verifying against original SHA256",
+  "files": [
+    {
+      "stage": "B",
+      "restored_path": "reports/workflow_B.md",
+      "sha256": "f56e87f2f83cc39336d1f2eca7c1a3330dd54bb922005d27a14facf8dfb31b9e",
+      "matches_original_receipt": true,
+      "editorial_copy": "reports/editorial/workflow_B.md",
+      "receipt_modified": false
+    },
+    {
+      "stage": "C",
+      "restored_path": "reports/workflow_C.md",
+      "sha256": "5651e70d65d243f3e0d4ef8efd0a88b5f50a44083f34b17efffbee461f7ed140",
+      "matches_original_receipt": true,
+      "editorial_copy": "reports/editorial/workflow_C.md",
+      "receipt_modified": false
+    }
+  ],
+  "stage_files_checked": 58,
+  "remaining_mismatches": []
+}

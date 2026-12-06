@@ -1,0 +1,11 @@
+Observed during the successful first and only execution of src/workflow/16_adjusted_logistic.py, AFTER Logit.fit returned with no captured fit warning:
+- line 82, fitted=expit(X@beta); information=(X.T*(fitted*(1-fitted)))@X:
+  RuntimeWarning: divide by zero encountered in matmul
+  RuntimeWarning: overflow encountered in matmul
+  RuntimeWarning: invalid value encountered in matmul
+- line 83, eig=np.linalg.eigvalsh(information); score=X.T@(y-fitted):
+  same three matmul warnings
+- line 97, standardized prediction/gradient/covariance calculation:
+  same three matmul warnings
+
+Process exit was 0; all resulting coefficients, score, information, covariance and reported probabilities/intervals were finite and passed in-script checks. fit_warning_count=0 describes only the captured Logit.fit call, NOT the entire script. Preserve this distinction. Do not silently suppress or claim no warning occurred. No second model was fitted. Separate scalar-pattern reconstruction is used to investigate numerical impact. Exact underlying backend cause is not established.

@@ -1,0 +1,14 @@
+item,target,status,remaining_action
+Code,src/workflow/; results/comparison/evidence/autonomous/src/,PRESENT,Final release portability/content review still needed
+README,README.md,PRESENT,Final release paths/commands must be checked
+Error analysis,reports/error_analysis.md,PRESENT_FINAL_FACTUAL_TEXT,Student final read-through recommended
+One-page reflection,reports/reflection.md or reports/reflection.pdf,MISSING,Student supplies actual learning/choices; edit and verify one-page layout
+Analysis,reports/analysis.md,PRESENT,Final consistency/provenance pass before release
+Headline human verification,results/verification/human/student_attestation.json,STUDENT_REPORTED_COMPLETE,No screenshot/formulas supplied; preserve accurate evidence description
+Three initial human checks,notes/human_verification/excel_intake_checks.md,NOT_SEPARATELY_CONFIRMED,Student confirms actual completed scope/steps
+Data attribution,DATA_LICENSE.md,PRESENT,Preserve source notices
+Clean reproduction,README.md,NOT_VALIDATED,Check release paths/dependencies/order; no claim of one-command success
+Final release inventory,notes/final_repository_file_inventory.csv,STALE,Refresh after all edits; exclude optional script27 and its AI recalculation outputs
+Clean submission directory and ZIP,Not created,MISSING,Stage reviewed exact file list; exclude response data and unrelated material
+GitHub and Blackboard,No confirmed repository link/submission,PENDING,"Verify current remote/upload and access, then submit link plus matching ZIP"
+Original code license,LICENSE,OPTIONAL_UNDECIDED,Not an explicit course deliverable; do not block submission

@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-12-06T13:14:01.640794+00:00",
+  "authorization": "EXECUTE_D_SINGLE_SUPPLEMENTARY_LOGISTIC_MODEL",
+  "actual_user_instruction_english_translation": "User explicitly approved the optional adjustment in plan v0.4 as supplementary analysis, to examine professional-work-experience associations accounting for approved role groups and the three current AI-use frequencies, not to seek significance. Fit one logistic model for explicit_distrust with the three experience groups, approved roles and AISelect frequencies; no interactions, variable selection, model search, age, country or other covariates. Prefer the frozen primary sample; explain any required sample change before proceeding, with no silent deletion. Save the full regression table and design/convergence/separation checks. Primarily report standardized probabilities and 10+ minus <5 adjusted percentage-point difference with 95% confidence interval, standardization/interval methods/software versions, traceable to results and numbered code. Retain all directions/significance; no causality. Supplement B/C rather than replace them. Keep original Autonomous specification frozen; finish its original scope first; regression is not automatically an independent comparison task. Stop for report-chat review.",
+  "text_note": "Faithful English translation of actual current user authorization, not a quotation. Timestamp is recording time.",
+  "model_identifier": "Codex",
+  "backend_version": "Unavailable; not invented",
+  "human_verification": "PENDING",
+  "Autonomous_regression_extension": false
+}

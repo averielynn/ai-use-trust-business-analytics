@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-06T14:18:47.031028+00:00",
+  "authorization": "READ_ONLY_ORIGINAL_V04_A_B_C_AUDIT_AND_COMPARISON",
+  "actual_user_instruction_english_translation": "User states Autonomous completed and sealed in the independent directory, authorizes read-only integrity/input/external-baseline audit and cross-run comparison saved only in the main project. Compare original v0.4 A/B/C, exclude regression D. Inspect code/logs/unresolved issues/errors, state contamination-evidence limits. Preserve differences before investigation; no editing sealed results, new model/question, uploads or submission. Save numbered scripts, verification/difference tables and report; update mistakes and handoff; report checks/differences/unresolved issues and accurate final-report wording.",
+  "note": "Faithful translation of actual current instruction, not quotation; timestamp is recording time.",
+  "human_verification": "PENDING"
+}
